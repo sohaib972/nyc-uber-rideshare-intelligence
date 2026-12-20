@@ -1,0 +1,3 @@
+818d85770526a0b9d454aff6f640cbacf085c647aff828e23d71addaa8f3d86f  src/rag.py
+3133ca62ef83e579b508a9f4ad6aa2c65f02832caf3c96039bdbdcdbc33c8658  tests/test_notice_retrieval.py
+6513a1e1596d94ebb594d9115928fe2114623d8a926b3e5d8cae3708123ac053  scripts/verify_notice_sources.py

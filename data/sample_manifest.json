@@ -1,0 +1,18 @@
+[
+  {
+    "source_file": "fhvhv_tripdata_2024-12.parquet",
+    "source_rows_scanned": 21068851,
+    "sample_rows": 210324,
+    "probability": 0.01,
+    "seed": 4115934556,
+    "seconds": 10.53
+  },
+  {
+    "source_file": "fhvhv_tripdata_2025-01.parquet",
+    "source_rows_scanned": 20405666,
+    "sample_rows": 204828,
+    "probability": 0.01,
+    "seed": 2780155244,
+    "seconds": 6.44
+  }
+]

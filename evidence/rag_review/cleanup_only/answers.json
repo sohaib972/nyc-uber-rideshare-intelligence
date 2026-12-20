@@ -1,0 +1,1279 @@
+[
+  {
+    "id": "E01",
+    "question": "Which event is timestamped by request_datetime?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "passenger requested"
+    ],
+    "expected": "The time the passenger requested pickup.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "trip_records.html"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that received the original trip request. request_datetime Date/time when passenger requested to be picked up. on_scene_datetime Date/time when driver arrived at the pick-up location (Accessible Vehicles- only). pickup_datetime The date and time of the trip pick-up. dropoff_datetime The date and time of the trip drop-off. PULocationID TLC Taxi Zone in which the trip began. DOLocationID TLC Taxi Zone in which the trip ended. trip_miles Total miles for passenger trip. trip_time Total time in seconds for passenger trip. base_passenger_fare Base passenger fare before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that received the original trip request. request_datetime Date/time when passenger requested to be picked up. on_scene_datetime Date/time when driver arrived at the pick-up location (Accessible Vehicles- only). pickup_datetime The date and time of the trip pick-up. dropoff_datetime The date and time of the trip drop-off. PULocationID TLC Taxi Zone in which the trip began. DOLocationID TLC Taxi Zone in which the trip ended. trip_miles Total miles for passenger trip. trip_time Total time in seconds for passenger trip. base_passenger_fare Base passenger fare before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop",
+          "metadata": {
+            "publication_date": "2025-03-18",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "title": "TLC HVFHS data dictionary",
+            "page": 1,
+            "snapshot": "2026-12-02",
+            "date_basis": "source metadata",
+            "document_type": "data_dictionary",
+            "file": "hvfhs_dictionary.pdf",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf"
+          },
+          "distance": 0.8202975988388062,
+          "ranking_score": 0.37029759883880614,
+          "citation": "[1]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The event timestamped by request_datetime is when the passenger requested to be picked up. [1]"
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E02",
+    "question": "For which vehicles is on_scene_datetime recorded, and what event does it describe?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "driver arrived",
+      "accessible"
+    ],
+    "expected": "Driver arrival at pickup; accessible vehicles only.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "trip_records.html",
+      "trip_records.html"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that received the original trip request. request_datetime Date/time when passenger requested to be picked up. on_scene_datetime Date/time when driver arrived at the pick-up location (Accessible Vehicles- only). pickup_datetime The date and time of the trip pick-up. dropoff_datetime The date and time of the trip drop-off. PULocationID TLC Taxi Zone in which the trip began. DOLocationID TLC Taxi Zone in which the trip ended. trip_miles Total miles for passenger trip. trip_time Total time in seconds for passenger trip. base_passenger_fare Base passenger fare before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that received the original trip request. request_datetime Date/time when passenger requested to be picked up. on_scene_datetime Date/time when driver arrived at the pick-up location (Accessible Vehicles- only). pickup_datetime The date and time of the trip pick-up. dropoff_datetime The date and time of the trip drop-off. PULocationID TLC Taxi Zone in which the trip began. DOLocationID TLC Taxi Zone in which the trip ended. trip_miles Total miles for passenger trip. trip_time Total time in seconds for passenger trip. base_passenger_fare Base passenger fare before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop",
+          "metadata": {
+            "publication_date": "2025-03-18",
+            "page": 1,
+            "file": "hvfhs_dictionary.pdf",
+            "title": "TLC HVFHS data dictionary",
+            "document_type": "data_dictionary",
+            "date_basis": "source metadata",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "snapshot": "2026-12-02",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf"
+          },
+          "distance": 0.7064549326896667,
+          "ranking_score": 0.25645493268966674,
+          "citation": "[1]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "on_scene_datetime is recorded for accessible vehicles dispatched by TLC. It describes the date and time when the driver arrived at the pick-up location. [1]"
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E03",
+    "question": "In the trip dictionary, what does originating_base_num identify?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "original trip request"
+    ],
+    "expected": "The base that received the original request.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "trip_records.html"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that received the original trip request. request_datetime Date/time when passenger requested to be picked up. on_scene_datetime Date/time when driver arrived at the pick-up location (Accessible Vehicles- only). pickup_datetime The date and time of the trip pick-up. dropoff_datetime The date and time of the trip drop-off. PULocationID TLC Taxi Zone in which the trip began. DOLocationID TLC Taxi Zone in which the trip ended. trip_miles Total miles for passenger trip. trip_time Total time in seconds for passenger trip. base_passenger_fare Base passenger fare before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that received the original trip request. request_datetime Date/time when passenger requested to be picked up. on_scene_datetime Date/time when driver arrived at the pick-up location (Accessible Vehicles- only). pickup_datetime The date and time of the trip pick-up. dropoff_datetime The date and time of the trip drop-off. PULocationID TLC Taxi Zone in which the trip began. DOLocationID TLC Taxi Zone in which the trip ended. trip_miles Total miles for passenger trip. trip_time Total time in seconds for passenger trip. base_passenger_fare Base passenger fare before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop",
+          "metadata": {
+            "title": "TLC HVFHS data dictionary",
+            "snapshot": "2026-12-02",
+            "page": 1,
+            "file": "hvfhs_dictionary.pdf",
+            "publication_date": "2025-03-18",
+            "document_type": "data_dictionary",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "date_basis": "source metadata"
+          },
+          "distance": 0.7647185325622559,
+          "ranking_score": 0.31471853256225585,
+          "citation": "[1]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "originating_base_num identifies the base number of the base that received the original trip request. [1]"
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E04",
+    "question": "What unit is used for trip_time?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "seconds"
+    ],
+    "expected": "Seconds of passenger-trip time.",
+    "retrieved_files": [
+      "trip_records.html",
+      "driver_pay.html",
+      "tlc_f5835b00becf6a0c.pdf"
+    ],
+    "retrieval_hit_at_3": false,
+    "result": {
+      "answer": "[1] TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee\n\n[2] utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip. The driver pay calculator below can be used to determine the minimum payment for trips according to the formula. Use the calculator in Driver Pay Calculator. More information on TLC\u2019s driver pay rules, as well as the current pay rates, can be found by visiting the pages below. The approved rules can be found in Driver Income Rules 04-Dec-2018 (PDF). Driver Pay Calculator Driver Pay for Drivers Driver Pay for Bases Driver Pay Rates For more information email driverpay@tlc.nyc.gov\n\n[3] contact the TIF Program Team at TIF@TLC.NYC. GOV or 212.676.1111. For payment questions send an email to TIF@TLC.NYC. GOV. Accessible Dispatch Program The owner or agent decides the payment method. Drivers should receive payment once a week for dispatched trips completed in the prior week. A dispatch payment to compensate drivers for traveling to the passenger pickup point, in addition to the metered fare. The dispatch payment is based on how far the driver drives to reach the passenger pickup location. All trips dispatched by the Accessible Taxi Dispatcher. The owner or agent of the vehicle is responsible for making dispatch payments to drivers. Visit the Accessible Dispatch program page.",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee",
+          "metadata": {
+            "title": "TLC trip record data",
+            "snapshot": "2026-12-02",
+            "document_type": "reference_page",
+            "page": 0,
+            "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+            "date_basis": "source metadata",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "file": "trip_records.html",
+            "publication_date": "undated; snapshot 2026-12-02"
+          },
+          "distance": 0.638343870639801,
+          "ranking_score": 0.638343870639801,
+          "citation": "[1]"
+        },
+        {
+          "text": "utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip. The driver pay calculator below can be used to determine the minimum payment for trips according to the formula. Use the calculator in Driver Pay Calculator. More information on TLC\u2019s driver pay rules, as well as the current pay rates, can be found by visiting the pages below. The approved rules can be found in Driver Income Rules 04-Dec-2018 (PDF). Driver Pay Calculator Driver Pay for Drivers Driver Pay for Bases Driver Pay Rates For more information email driverpay@tlc.nyc.gov",
+          "metadata": {
+            "applicability": "Reference snapshot; current applicability not verified",
+            "title": "TLC driver pay",
+            "document_type": "reference_page",
+            "snapshot": "2026-12-02",
+            "url": "https://www.nyc.gov/site/tlc/about/driver-pay.page",
+            "page": 0,
+            "date_basis": "source metadata",
+            "file": "driver_pay.html",
+            "publication_date": "undated; snapshot 2026-12-02"
+          },
+          "distance": 0.6662108898162842,
+          "ranking_score": 0.6662108898162842,
+          "citation": "[2]"
+        },
+        {
+          "text": "contact the TIF Program Team at TIF@TLC.NYC. GOV or 212.676.1111. For payment questions send an email to TIF@TLC.NYC. GOV. Accessible Dispatch Program The owner or agent decides the payment method. Drivers should receive payment once a week for dispatched trips completed in the prior week. A dispatch payment to compensate drivers for traveling to the passenger pickup point, in addition to the metered fare. The dispatch payment is based on how far the driver drives to reach the passenger pickup location. All trips dispatched by the Accessible Taxi Dispatcher. The owner or agent of the vehicle is responsible for making dispatch payments to drivers. Visit the Accessible Dispatch program page.",
+          "metadata": {
+            "title": "17 - 02 Incentives for Accessible Service",
+            "publication_date": "2017-01-19",
+            "snapshot": "2026-12-03",
+            "file": "tlc_f5835b00becf6a0c.pdf",
+            "date_basis": "explicit notice header",
+            "page": 2,
+            "applicability": "Historical notice; current applicability not verified",
+            "document_type": "historical_notice",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry_notice_17_02.pdf"
+          },
+          "distance": 0.709200918674469,
+          "ranking_score": 0.709200918674469,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The trip_time is measured in hours."
+    ],
+    "required_fact_strings_present": false,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E05",
+    "question": "Does trip_miles describe the passenger trip or a driver's whole shift?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "passenger trip"
+    ],
+    "expected": "Passenger-trip miles, not full-shift distance.",
+    "retrieved_files": [
+      "driver_pay.html",
+      "driver_pay.html",
+      "trip_records.html"
+    ],
+    "retrieval_hit_at_3": false,
+    "result": {
+      "answer": "[1] Driver Pay Driver Pay Protections Explainer Video: Rules Effective February 01, 2019 Video del Pago a los Conductores en espa\u00f1ol The Taxi and Limousine Commission adopted rules in December 2018 to protect driver earnings. Beginning February 1, 2019, High-Volume For-Hire Services must pay drivers a minimum amount for each trip. For more information visit High-Volume For-Hire Services. The minimum pay standard will significantly increase earnings for the majority of drivers working for the High-Volume companies. The pay standard has three components which combine to provide drivers a minimum take-home pay for each trip after covering expenses: time, distance, and utilization. The time component of the formula ensures drivers are compensated for all time spent on the road. The distance component ensures all major expenses borne by drivers are covered. The utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip.\n\n[2] utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip. The driver pay calculator below can be used to determine the minimum payment for trips according to the formula. Use the calculator in Driver Pay Calculator. More information on TLC\u2019s driver pay rules, as well as the current pay rates, can be found by visiting the pages below. The approved rules can be found in Driver Income Rules 04-Dec-2018 (PDF). Driver Pay Calculator Driver Pay for Drivers Driver Pay for Bases Driver Pay Rates For more information email driverpay@tlc.nyc.gov\n\n[3] TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "Driver Pay Driver Pay Protections Explainer Video: Rules Effective February 01, 2019 Video del Pago a los Conductores en espa\u00f1ol The Taxi and Limousine Commission adopted rules in December 2018 to protect driver earnings. Beginning February 1, 2019, High-Volume For-Hire Services must pay drivers a minimum amount for each trip. For more information visit High-Volume For-Hire Services. The minimum pay standard will significantly increase earnings for the majority of drivers working for the High-Volume companies. The pay standard has three components which combine to provide drivers a minimum take-home pay for each trip after covering expenses: time, distance, and utilization. The time component of the formula ensures drivers are compensated for all time spent on the road. The distance component ensures all major expenses borne by drivers are covered. The utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip.",
+          "metadata": {
+            "publication_date": "undated; snapshot 2026-12-02",
+            "snapshot": "2026-12-02",
+            "file": "driver_pay.html",
+            "url": "https://www.nyc.gov/site/tlc/about/driver-pay.page",
+            "page": 0,
+            "applicability": "Reference snapshot; current applicability not verified",
+            "date_basis": "source metadata",
+            "document_type": "reference_page",
+            "title": "TLC driver pay"
+          },
+          "distance": 0.587764322757721,
+          "ranking_score": 0.587764322757721,
+          "citation": "[1]"
+        },
+        {
+          "text": "utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip. The driver pay calculator below can be used to determine the minimum payment for trips according to the formula. Use the calculator in Driver Pay Calculator. More information on TLC\u2019s driver pay rules, as well as the current pay rates, can be found by visiting the pages below. The approved rules can be found in Driver Income Rules 04-Dec-2018 (PDF). Driver Pay Calculator Driver Pay for Drivers Driver Pay for Bases Driver Pay Rates For more information email driverpay@tlc.nyc.gov",
+          "metadata": {
+            "page": 0,
+            "url": "https://www.nyc.gov/site/tlc/about/driver-pay.page",
+            "document_type": "reference_page",
+            "publication_date": "undated; snapshot 2026-12-02",
+            "title": "TLC driver pay",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "file": "driver_pay.html",
+            "snapshot": "2026-12-02",
+            "date_basis": "source metadata"
+          },
+          "distance": 0.5943911075592041,
+          "ranking_score": 0.5943911075592041,
+          "citation": "[2]"
+        },
+        {
+          "text": "TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee",
+          "metadata": {
+            "publication_date": "undated; snapshot 2026-12-02",
+            "snapshot": "2026-12-02",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "file": "trip_records.html",
+            "page": 0,
+            "title": "TLC trip record data",
+            "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+            "document_type": "reference_page",
+            "date_basis": "source metadata"
+          },
+          "distance": 0.6145100593566895,
+          "ranking_score": 0.6145100593566895,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The trip_miles field in TLC trip record data captures the distance traveled by the taxi during a trip, not the entire shift of the driver."
+    ],
+    "required_fact_strings_present": false,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E06",
+    "question": "Which charges have not yet been added to base_passenger_fare?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "before",
+      "tolls",
+      "tips",
+      "taxes",
+      "fees"
+    ],
+    "expected": "Base fare before tolls, tips, taxes and fees.",
+    "retrieved_files": [
+      "tlc_0a9ec4701d156c5f.pdf",
+      "tlc_d819a6cf36a618de.pdf",
+      "tlc_3b737ea8db13d92f.pdf"
+    ],
+    "retrieval_hit_at_3": false,
+    "result": {
+      "answer": "[1] Industry Notice #24-08 9/5/2024 For Immediate Release David Do Commissioner/Chair tlccommissioner@tlc.nyc.gov Jason Kersten TLC Communications press@tlc.nyc.gov 33 Beaver Street 22nd Floor New York, NY 10004 NOTICE: FLEX FARE PILOT PROGRAM TO BE PERMANENT BEGINNING 9/21/2024 The new TLC rules making the Flex Fare Pilot Program permanent will go into effect on 9/21/24. These rules were passed unanimously by the Commission on August 14, 2024. TLC recognized that passengers appreciate upfront pricing offered by FHVs. The new rules will allow yellow and green taxicab customers the same option of up-front pricing as FHV customers. Moreover, the new rules ensure that yellow and green taxicab drivers will be able to see any fees that the E-Hail App Provider may charge prior to accepting a trip, and a breakdown of the itemized charges in electronic form after the trip is complete, including the amount of tip. The full rule can be viewed here: https://www.nyc.gov/assets/tlc/downloads/pdf/flex_fare_rule_packa ge_08_14_24.pdf\n\n[2] by high- volume for-hire services (currently Lyft and Uber) will be $2.50 per trip; the charge for taxis, street hail liveries (SHLs), and trips dispatched by other FHV bases (black car, livery, and luxury limousine bases) will be $1.25 per trip. For taxis and SHLs, the per-trip charge must be added to the meter. Under this per-trip charge plan, taxis, SHLs, and FHVs would not be charged unless the vehicle is on a trip. FHV bases must enter into an agreement with the MTA to collect and remit the per-trip charge in order for the per-trip charge to apply to trips dispatched by that base. Similarly, technology system providers (TSPs) must agree to collect and remit the per-trip charge in order for the per- trip charge to apply to trips completed in vehicles that are equipped with that TSP\u2019s technology system. FHVs dispatched by a base that has not entered into the agreement, as well as taxis and SHLs utilizing a TSP that has not entered into the agreement, may be charged a $15 toll up to once per day\n\n[3] high- volume for-hire services (currently Lyft and Uber) will be $1.50 per trip; the charge for taxis, street hail liveries (SHLs), and trips dispatched by other FHV bases (black car, livery, and luxury limousine bases) will be $0.75 per trip. For taxis and SHLs, the per-trip charge must be added to the meter. Under this per-trip charge plan, taxis, SHLs, and FHVs would not be charged unless the vehicle is on a trip. FHV bases must enter into an agreement with the MTA to collect and remit the per-trip charge for the per-trip charge to apply to trips dispatched by that base. Similarly, technology system providers (TSPs) must agree to collect and remit the per-trip charge for the per-trip charge to apply to trips completed in vehicles that are equipped with that TSP\u2019s technology system. FHVs dispatched by a base that has not entered into the agreement, as well as taxis and SHLs utilizing a TSP that has not entered into the agreement, may be charged a $9 toll up to once per day paid by the vehicle owner, instead",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "Industry Notice #24-08 9/5/2024 For Immediate Release David Do Commissioner/Chair tlccommissioner@tlc.nyc.gov Jason Kersten TLC Communications press@tlc.nyc.gov 33 Beaver Street 22nd Floor New York, NY 10004 NOTICE: FLEX FARE PILOT PROGRAM TO BE PERMANENT BEGINNING 9/21/2024 The new TLC rules making the Flex Fare Pilot Program permanent will go into effect on 9/21/24. These rules were passed unanimously by the Commission on August 14, 2024. TLC recognized that passengers appreciate upfront pricing offered by FHVs. The new rules will allow yellow and green taxicab customers the same option of up-front pricing as FHV customers. Moreover, the new rules ensure that yellow and green taxicab drivers will be able to see any fees that the E-Hail App Provider may charge prior to accepting a trip, and a breakdown of the itemized charges in electronic form after the trip is complete, including the amount of tip. The full rule can be viewed here: https://www.nyc.gov/assets/tlc/downloads/pdf/flex_fare_rule_packa ge_08_14_24.pdf",
+          "metadata": {
+            "page": 1,
+            "applicability": "Historical notice; current applicability not verified",
+            "snapshot": "2026-12-03",
+            "file": "tlc_0a9ec4701d156c5f.pdf",
+            "title": "24-08 Flex Fare Pilot Program to Be Permanent on 9/21/28 Industry Notice 24-08",
+            "publication_date": "2024-09-05",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_24_08_english.pdf",
+            "document_type": "historical_notice",
+            "date_basis": "explicit notice header"
+          },
+          "distance": 0.5161157846450806,
+          "ranking_score": 0.5161157846450806,
+          "citation": "[1]"
+        },
+        {
+          "text": "by high- volume for-hire services (currently Lyft and Uber) will be $2.50 per trip; the charge for taxis, street hail liveries (SHLs), and trips dispatched by other FHV bases (black car, livery, and luxury limousine bases) will be $1.25 per trip. For taxis and SHLs, the per-trip charge must be added to the meter. Under this per-trip charge plan, taxis, SHLs, and FHVs would not be charged unless the vehicle is on a trip. FHV bases must enter into an agreement with the MTA to collect and remit the per-trip charge in order for the per-trip charge to apply to trips dispatched by that base. Similarly, technology system providers (TSPs) must agree to collect and remit the per-trip charge in order for the per- trip charge to apply to trips completed in vehicles that are equipped with that TSP\u2019s technology system. FHVs dispatched by a base that has not entered into the agreement, as well as taxis and SHLs utilizing a TSP that has not entered into the agreement, may be charged a $15 toll up to once per day",
+          "metadata": {
+            "file": "tlc_d819a6cf36a618de.pdf",
+            "date_basis": "explicit notice header",
+            "applicability": "Historical notice; current applicability not verified",
+            "title": "24-06 MTA Congestion Pricing Toll to Go Into Effect June 30, 2024 Industry Notice 24-06",
+            "page": 1,
+            "snapshot": "2026-12-03",
+            "document_type": "historical_notice",
+            "publication_date": "2024-05-21",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_24_06_english.pdf"
+          },
+          "distance": 0.5252662301063538,
+          "ranking_score": 0.5252662301063538,
+          "citation": "[2]"
+        },
+        {
+          "text": "high- volume for-hire services (currently Lyft and Uber) will be $1.50 per trip; the charge for taxis, street hail liveries (SHLs), and trips dispatched by other FHV bases (black car, livery, and luxury limousine bases) will be $0.75 per trip. For taxis and SHLs, the per-trip charge must be added to the meter. Under this per-trip charge plan, taxis, SHLs, and FHVs would not be charged unless the vehicle is on a trip. FHV bases must enter into an agreement with the MTA to collect and remit the per-trip charge for the per-trip charge to apply to trips dispatched by that base. Similarly, technology system providers (TSPs) must agree to collect and remit the per-trip charge for the per-trip charge to apply to trips completed in vehicles that are equipped with that TSP\u2019s technology system. FHVs dispatched by a base that has not entered into the agreement, as well as taxis and SHLs utilizing a TSP that has not entered into the agreement, may be charged a $9 toll up to once per day paid by the vehicle owner, instead",
+          "metadata": {
+            "publication_date": "2024-12-05",
+            "applicability": "Historical notice; current applicability not verified",
+            "snapshot": "2026-12-03",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_24_10_english.pdf",
+            "title": "24-10 Congestion Pricing Toll to Go Into Effect January 5, 2025 Industry Notice 24-10",
+            "date_basis": "explicit notice header",
+            "file": "tlc_3b737ea8db13d92f.pdf",
+            "page": 1,
+            "document_type": "historical_notice"
+          },
+          "distance": 0.5293663740158081,
+          "ranking_score": 0.5293663740158081,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "Taxis and SHLs have not yet been charged a $15 toll up to once per day. FHVs dispatched by a base that has not entered into the agreement, as well as taxis and SHLs utilizing a TSP that has not entered into the agreement, may be charged a $15 toll up to once per day."
+    ],
+    "required_fact_strings_present": false,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E07",
+    "question": "In the TLC dictionary, whose payments are recorded as tips?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "tips",
+      "passenger"
+    ],
+    "expected": "Tips received from the passenger.",
+    "retrieved_files": [
+      "tlc_0a9ec4701d156c5f.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_e6e1c13841563d73.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] in electronic form after the trip is complete, including the amount of tip. The full rule can be viewed here: https://www.nyc.gov/assets/tlc/downloads/pdf/flex_fare_rule_packa ge_08_14_24.pdf\n\n[2] before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.\n\n[3] Sincerely, Taxi and Limousine Commission List of TLC-Licensed Public Taximeter Shops On Next Page",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "in electronic form after the trip is complete, including the amount of tip. The full rule can be viewed here: https://www.nyc.gov/assets/tlc/downloads/pdf/flex_fare_rule_packa ge_08_14_24.pdf",
+          "metadata": {
+            "page": 1,
+            "applicability": "Historical notice; current applicability not verified",
+            "snapshot": "2026-12-03",
+            "title": "24-08 Flex Fare Pilot Program to Be Permanent on 9/21/28 Industry Notice 24-08",
+            "date_basis": "explicit notice header",
+            "document_type": "historical_notice",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_24_08_english.pdf",
+            "publication_date": "2024-09-05",
+            "file": "tlc_0a9ec4701d156c5f.pdf"
+          },
+          "distance": 0.5623508095741272,
+          "ranking_score": 0.5623508095741272,
+          "citation": "[1]"
+        },
+        {
+          "text": "before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+          "metadata": {
+            "date_basis": "source metadata",
+            "snapshot": "2026-12-02",
+            "publication_date": "2025-03-18",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "document_type": "data_dictionary",
+            "page": 1,
+            "title": "TLC HVFHS data dictionary",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "file": "hvfhs_dictionary.pdf"
+          },
+          "distance": 0.6289844512939453,
+          "ranking_score": 0.6289844512939453,
+          "citation": "[2]"
+        },
+        {
+          "text": "Sincerely, Taxi and Limousine Commission List of TLC-Licensed Public Taximeter Shops On Next Page",
+          "metadata": {
+            "publication_date": "2022-11-30",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_22_02_english.pdf",
+            "file": "tlc_e6e1c13841563d73.pdf",
+            "page": 2,
+            "date_basis": "explicit notice header",
+            "snapshot": "2026-12-03",
+            "title": "November 30 \u2013 New Taxi and Street Hail Livery (SHL) Meter Fare Structure Effective 12/19/22 Industry Notice 22-02",
+            "applicability": "Historical notice; current applicability not verified",
+            "document_type": "historical_notice"
+          },
+          "distance": 0.6302504539489746,
+          "ranking_score": 0.6302504539489746,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The tips are recorded as driver pay (not including tolls or tips and net of commission, surcharges, or taxes)."
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E08",
+    "question": "What does the bcf amount represent in a trip record?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "black car fund"
+    ],
+    "expected": "Amount collected for the Black Car Fund.",
+    "retrieved_files": [
+      "trip_records.html",
+      "hvfhs_dictionary.pdf",
+      "tlc_0a9ec4701d156c5f.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee\n\n[2] before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.\n\n[3] in electronic form after the trip is complete, including the amount of tip. The full rule can be viewed here: https://www.nyc.gov/assets/tlc/downloads/pdf/flex_fare_rule_packa ge_08_14_24.pdf",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee",
+          "metadata": {
+            "applicability": "Reference snapshot; current applicability not verified",
+            "snapshot": "2026-12-02",
+            "date_basis": "source metadata",
+            "title": "TLC trip record data",
+            "document_type": "reference_page",
+            "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+            "file": "trip_records.html",
+            "publication_date": "undated; snapshot 2026-12-02",
+            "page": 0
+          },
+          "distance": 0.4996904730796814,
+          "ranking_score": 0.4996904730796814,
+          "citation": "[1]"
+        },
+        {
+          "text": "before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+          "metadata": {
+            "publication_date": "2025-03-18",
+            "date_basis": "source metadata",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "page": 1,
+            "document_type": "data_dictionary",
+            "snapshot": "2026-12-02",
+            "title": "TLC HVFHS data dictionary",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "file": "hvfhs_dictionary.pdf"
+          },
+          "distance": 0.5023247003555298,
+          "ranking_score": 0.5023247003555298,
+          "citation": "[2]"
+        },
+        {
+          "text": "in electronic form after the trip is complete, including the amount of tip. The full rule can be viewed here: https://www.nyc.gov/assets/tlc/downloads/pdf/flex_fare_rule_packa ge_08_14_24.pdf",
+          "metadata": {
+            "file": "tlc_0a9ec4701d156c5f.pdf",
+            "snapshot": "2026-12-03",
+            "document_type": "historical_notice",
+            "publication_date": "2024-09-05",
+            "applicability": "Historical notice; current applicability not verified",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_24_08_english.pdf",
+            "date_basis": "explicit notice header",
+            "page": 1,
+            "title": "24-08 Flex Fare Pilot Program to Be Permanent on 9/21/28 Industry Notice 24-08"
+          },
+          "distance": 0.5276495218276978,
+          "ranking_score": 0.5276495218276978,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The bcf amount represents the total amount collected in trip for the Black Car Fund."
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E09",
+    "question": "Which tax is measured by sales_tax?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "nys sales tax"
+    ],
+    "expected": "New York State sales tax collected on the trip.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "tlc_e6e1c13841563d73.pdf",
+      "tlc_e6e1c13841563d73.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+          "metadata": {
+            "file": "hvfhs_dictionary.pdf",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "document_type": "data_dictionary",
+            "snapshot": "2026-12-02",
+            "page": 1,
+            "publication_date": "2025-03-18",
+            "date_basis": "source metadata",
+            "title": "TLC HVFHS data dictionary",
+            "applicability": "Reference snapshot; current applicability not verified"
+          },
+          "distance": 0.6650025248527527,
+          "ranking_score": 0.21500252485275267,
+          "citation": "[1]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The sales_tax is measured by the total amount collected in trip for NYS sales tax. [1]"
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E10",
+    "question": "Can shared_request_flag be Y even if no match occurred? Explain the definition.",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "regardless",
+      "matched"
+    ],
+    "expected": "Yes; agreement to a shared ride is recorded regardless of matching.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_e6050db460fa2d40.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+          "metadata": {
+            "publication_date": "2025-03-18",
+            "title": "TLC HVFHS data dictionary",
+            "page": 1,
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "file": "hvfhs_dictionary.pdf",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "document_type": "data_dictionary",
+            "snapshot": "2026-12-02",
+            "date_basis": "source metadata"
+          },
+          "distance": 0.6856136918067932,
+          "ranking_score": 0.2356136918067932,
+          "citation": "[1]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The shared_request_flag can be Y even if no match occurred. According to the TLC HVFHS data dictionary, this flag indicates whether the passenger agreed to a shared/pooled ride, regardless of whether they were matched. [1]"
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E11",
+    "question": "What distinguishes shared_match_flag from an agreement to pool?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "share the vehicle",
+      "booked separately"
+    ],
+    "expected": "Actual sharing with a separately booking passenger at some point in the trip.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_55e29a9efd2a6e2b.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+          "metadata": {
+            "snapshot": "2026-12-02",
+            "document_type": "data_dictionary",
+            "page": 1,
+            "applicability": "Reference snapshot; current applicability not verified",
+            "date_basis": "source metadata",
+            "title": "TLC HVFHS data dictionary",
+            "publication_date": "2025-03-18",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "file": "hvfhs_dictionary.pdf"
+          },
+          "distance": 0.6623290777206421,
+          "ranking_score": 0.21232907772064208,
+          "citation": "[1]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The shared_match_flag indicates whether the passenger shared the vehicle with another passenger who booked separately during the trip, regardless of whether they agreed to do so. [1]"
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E12",
+    "question": "Which agency is referenced by access_a_ride_flag?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "metropolitan transportation authority"
+    ],
+    "expected": "The Metropolitan Transportation Authority (MTA).",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_a56ca3b8cbfcb1c7.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "before tolls, tips, taxes, and fees. tolls Total amount of all tolls paid in trip. bcf Total amount collected in trip for Black Car Fund. sales_tax Total amount collected in trip for NYS sales tax. congestion_surcharge Total amount collected in trip for NYS congestion surcharge. airport_fee $2.50 for both drop off and pick up at LaGuardia, Newark, and John F. Kennedy airports. tips Total amount of tips received from passenger. driver_pay Total driver pay (not including tolls or tips and net of commission, surcharges, or taxes). shared_request_flag Did the passenger agree to a shared/pooled ride, regardless of whether they were matched? (Y/N) shared_match_flag Did the passenger share the vehicle with another passenger who booked separately at any point during the trip? (Y/N) access_a_ride_flag Was the trip administered on behalf of the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+          "metadata": {
+            "publication_date": "2025-03-18",
+            "document_type": "data_dictionary",
+            "date_basis": "source metadata",
+            "page": 1,
+            "snapshot": "2026-12-02",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "title": "TLC HVFHS data dictionary",
+            "file": "hvfhs_dictionary.pdf"
+          },
+          "distance": 0.539642333984375,
+          "ranking_score": 0.08964233398437499,
+          "citation": "[1]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The agency referenced by access_a_ride_flag is the Metropolitan Transportation Authority (MTA). [1]"
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E13",
+    "question": "In what file format does TLC publish the large trip datasets?",
+    "source": "trip_records.html",
+    "facts": [
+      "parquet"
+    ],
+    "expected": "PARQUET.",
+    "retrieved_files": [
+      "trip_records.html",
+      "trip_records.html",
+      "hvfhs_dictionary.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee column has been added to the Yellow, Green, and High Volume FHV datasets to reflect new congestion pricing charges. Data Dictionaries and MetaData Trip Record User Guide Working With PARQUET Format Trip Record Data Download Links Trip data is published monthly on this website, typically with a two-month delay to allow time for full vendor submissions. Due to the size of the datasets, the trip record files have been stored in the PARQUET format. Please see the \u2018Working With PARQUET Format\u2019 under the Data Dictionaries and MetaData section for details. Please be advised that there may be minor changes in the near future to standardize the parquet schema across all years and datasets. If you would like to view the data on NYC Open Data, and export the data in\n\n[2] TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee\n\n[3] Data Dictionary \u2013 High Volume FHV Trip Records March 18, 2025 Page 1 of 1 This data dictionary describes High Volume FHV trip data. Each row represents a single trip in an FHV dispatched by one of NYC\u2019s licensed High Volume FHV bases. On August 14, 2018, Mayor de Blasio signed Local Law 149 of 2018, creating a new license category for TLC-licensed FHV businesses that currently dispatch or plan to dispatch more than 10,000 FHV trips in New York City per day under a single brand, trade, or operating name, referred to as High-Volume For-Hire Services (HVFHS). This law went into effect on Feb 1, 2019. For data dictionaries involving other trip types, and metadata like the TLC Taxi Zones, please visit http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml. Field Name Description hvfhs_license_num The TLC license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee column has been added to the Yellow, Green, and High Volume FHV datasets to reflect new congestion pricing charges. Data Dictionaries and MetaData Trip Record User Guide Working With PARQUET Format Trip Record Data Download Links Trip data is published monthly on this website, typically with a two-month delay to allow time for full vendor submissions. Due to the size of the datasets, the trip record files have been stored in the PARQUET format. Please see the \u2018Working With PARQUET Format\u2019 under the Data Dictionaries and MetaData section for details. Please be advised that there may be minor changes in the near future to standardize the parquet schema across all years and datasets. If you would like to view the data on NYC Open Data, and export the data in",
+          "metadata": {
+            "publication_date": "undated; snapshot 2026-12-02",
+            "file": "trip_records.html",
+            "date_basis": "source metadata",
+            "document_type": "reference_page",
+            "title": "TLC trip record data",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "snapshot": "2026-12-02",
+            "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+            "page": 0
+          },
+          "distance": 0.29998457431793213,
+          "ranking_score": 0.29998457431793213,
+          "citation": "[1]"
+        },
+        {
+          "text": "TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee",
+          "metadata": {
+            "publication_date": "undated; snapshot 2026-12-02",
+            "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+            "page": 0,
+            "document_type": "reference_page",
+            "title": "TLC trip record data",
+            "file": "trip_records.html",
+            "date_basis": "source metadata",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "snapshot": "2026-12-02"
+          },
+          "distance": 0.4588184952735901,
+          "ranking_score": 0.4588184952735901,
+          "citation": "[2]"
+        },
+        {
+          "text": "Data Dictionary \u2013 High Volume FHV Trip Records March 18, 2025 Page 1 of 1 This data dictionary describes High Volume FHV trip data. Each row represents a single trip in an FHV dispatched by one of NYC\u2019s licensed High Volume FHV bases. On August 14, 2018, Mayor de Blasio signed Local Law 149 of 2018, creating a new license category for TLC-licensed FHV businesses that currently dispatch or plan to dispatch more than 10,000 FHV trips in New York City per day under a single brand, trade, or operating name, referred to as High-Volume For-Hire Services (HVFHS). This law went into effect on Feb 1, 2019. For data dictionaries involving other trip types, and metadata like the TLC Taxi Zones, please visit http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml. Field Name Description hvfhs_license_num The TLC license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that",
+          "metadata": {
+            "document_type": "data_dictionary",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "file": "hvfhs_dictionary.pdf",
+            "snapshot": "2026-12-02",
+            "date_basis": "source metadata",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "title": "TLC HVFHS data dictionary",
+            "publication_date": "2025-03-18",
+            "page": 1
+          },
+          "distance": 0.5429331660270691,
+          "ranking_score": 0.5429331660270691,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "TLC publishes the large trip datasets in the PARQUET format."
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E14",
+    "question": "Since which year have high-volume FHV trips been published as a separate dataset?",
+    "source": "trip_records.html",
+    "facts": [
+      "2019"
+    ],
+    "expected": "2019.",
+    "retrieved_files": [
+      "trip_records.html",
+      "hvfhs_dictionary.pdf",
+      "trip_records.html"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee column has been added to the Yellow, Green, and High Volume FHV datasets to reflect new congestion pricing charges. Data Dictionaries and MetaData Trip Record User Guide Working With PARQUET Format Trip Record Data Download Links Trip data is published monthly on this website, typically with a two-month delay to allow time for full vendor submissions. Due to the size of the datasets, the trip record files have been stored in the PARQUET format. Please see the \u2018Working With PARQUET Format\u2019 under the Data Dictionaries and MetaData section for details. Please be advised that there may be minor changes in the near future to standardize the parquet schema across all years and datasets. If you would like to view the data on NYC Open Data, and export the data in\n\n[2] Data Dictionary \u2013 High Volume FHV Trip Records March 18, 2025 Page 1 of 1 This data dictionary describes High Volume FHV trip data. Each row represents a single trip in an FHV dispatched by one of NYC\u2019s licensed High Volume FHV bases. On August 14, 2018, Mayor de Blasio signed Local Law 149 of 2018, creating a new license category for TLC-licensed FHV businesses that currently dispatch or plan to dispatch more than 10,000 FHV trips in New York City per day under a single brand, trade, or operating name, referred to as High-Volume For-Hire Services (HVFHS). This law went into effect on Feb 1, 2019. For data dictionaries involving other trip types, and metadata like the TLC Taxi Zones, please visit http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml. Field Name Description hvfhs_license_num The TLC license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that\n\n[3] TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee column has been added to the Yellow, Green, and High Volume FHV datasets to reflect new congestion pricing charges. Data Dictionaries and MetaData Trip Record User Guide Working With PARQUET Format Trip Record Data Download Links Trip data is published monthly on this website, typically with a two-month delay to allow time for full vendor submissions. Due to the size of the datasets, the trip record files have been stored in the PARQUET format. Please see the \u2018Working With PARQUET Format\u2019 under the Data Dictionaries and MetaData section for details. Please be advised that there may be minor changes in the near future to standardize the parquet schema across all years and datasets. If you would like to view the data on NYC Open Data, and export the data in",
+          "metadata": {
+            "document_type": "reference_page",
+            "title": "TLC trip record data",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "file": "trip_records.html",
+            "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+            "publication_date": "undated; snapshot 2026-12-02",
+            "page": 0,
+            "snapshot": "2026-12-02",
+            "date_basis": "source metadata"
+          },
+          "distance": 0.37793004512786865,
+          "ranking_score": 0.37793004512786865,
+          "citation": "[1]"
+        },
+        {
+          "text": "Data Dictionary \u2013 High Volume FHV Trip Records March 18, 2025 Page 1 of 1 This data dictionary describes High Volume FHV trip data. Each row represents a single trip in an FHV dispatched by one of NYC\u2019s licensed High Volume FHV bases. On August 14, 2018, Mayor de Blasio signed Local Law 149 of 2018, creating a new license category for TLC-licensed FHV businesses that currently dispatch or plan to dispatch more than 10,000 FHV trips in New York City per day under a single brand, trade, or operating name, referred to as High-Volume For-Hire Services (HVFHS). This law went into effect on Feb 1, 2019. For data dictionaries involving other trip types, and metadata like the TLC Taxi Zones, please visit http://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml. Field Name Description hvfhs_license_num The TLC license number of the HVFHS base or business. As of September 2019, the HVFHS licensees are the following: \u2022 HV0002: Juno \u2022 HV0003: Uber \u2022 HV0004: Via \u2022 HV0005: Lyft dispatching_base_num The TLC Base License Number of the base that dispatched the trip. originating_base_num Base number of the base that",
+          "metadata": {
+            "file": "hvfhs_dictionary.pdf",
+            "document_type": "data_dictionary",
+            "snapshot": "2026-12-02",
+            "page": 1,
+            "title": "TLC HVFHS data dictionary",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "publication_date": "2025-03-18",
+            "date_basis": "source metadata"
+          },
+          "distance": 0.42827463150024414,
+          "ranking_score": 0.42827463150024414,
+          "citation": "[2]"
+        },
+        {
+          "text": "TLC Trip Record Data Yellow and green taxi trip records include fields capturing pickup and drop-off dates/times, pickup and drop-off locations, trip distances, itemized fares, rate types, payment types, and driver-reported passenger counts. The data used in the attached datasets were collected and provided to the NYC Taxi and Limousine Commission (TLC) by technology providers authorized under the Taxicab & Livery Passenger Enhancement Programs (TPEP/LPEP). The trip data was not created by the TLC, and TLC makes no representations as to the accuracy of these data. For-Hire Vehicle (\u201cFHV\u201d) trip records include fields capturing the dispatching base license number and the pickup date, time, and taxi zone location ID (shape file below).These records are generated from the FHV Trip Record submissions made by bases, so we cannot guarantee or confirm their accuracy or completeness. The TLC performs routine reviews of the records and takes enforcement actions when necessary to ensure, to the extent possible, complete and accurate information. Since 2019 high volume trip records (HVFHV) are reported in a separate (and more detailed) dataset. For 2025 data onwards, a cbd_congestion_fee",
+          "metadata": {
+            "page": 0,
+            "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "file": "trip_records.html",
+            "date_basis": "source metadata",
+            "snapshot": "2026-12-02",
+            "title": "TLC trip record data",
+            "publication_date": "undated; snapshot 2026-12-02",
+            "document_type": "reference_page"
+          },
+          "distance": 0.4615769386291504,
+          "ranking_score": 0.4615769386291504,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "Since 2019 high volume trip records (HVFHV) have been reported in a separate (and more detailed) dataset."
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E15",
+    "question": "What three components form the driver pay standard described on the TLC Driver Pay page?",
+    "source": "driver_pay.html",
+    "facts": [
+      "time",
+      "distance",
+      "utilization"
+    ],
+    "expected": "Time, distance and utilization.",
+    "retrieved_files": [
+      "driver_pay.html",
+      "driver_pay.html",
+      "tlc_931cdcd20d9a97c9.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip. The driver pay calculator below can be used to determine the minimum payment for trips according to the formula. Use the calculator in Driver Pay Calculator. More information on TLC\u2019s driver pay rules, as well as the current pay rates, can be found by visiting the pages below. The approved rules can be found in Driver Income Rules 04-Dec-2018 (PDF). Driver Pay Calculator Driver Pay for Drivers Driver Pay for Bases Driver Pay Rates For more information email driverpay@tlc.nyc.gov\n\n[2] Driver Pay Driver Pay Protections Explainer Video: Rules Effective February 01, 2019 Video del Pago a los Conductores en espa\u00f1ol The Taxi and Limousine Commission adopted rules in December 2018 to protect driver earnings. Beginning February 1, 2019, High-Volume For-Hire Services must pay drivers a minimum amount for each trip. For more information visit High-Volume For-Hire Services. The minimum pay standard will significantly increase earnings for the majority of drivers working for the High-Volume companies. The pay standard has three components which combine to provide drivers a minimum take-home pay for each trip after covering expenses: time, distance, and utilization. The time component of the formula ensures drivers are compensated for all time spent on the road. The distance component ensures all major expenses borne by drivers are covered. The utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip.\n\n[3] rates will go into effect for High Volume For- Hire Service drivers on December 19, 2022. Drivers should refer to the existing pay rates effective March 01, 2022, which can be found on the TLC\u2019s website. If you have questions about the current pay structure, please contact the TLC\u2019s Driver Protection Unit, which investigates pay related issues, by calling (718) 391-5539 or e-mailing driverprotection@tlc.nyc.gov. Sincerely, Taxi and Limousine Commission",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip. The driver pay calculator below can be used to determine the minimum payment for trips according to the formula. Use the calculator in Driver Pay Calculator. More information on TLC\u2019s driver pay rules, as well as the current pay rates, can be found by visiting the pages below. The approved rules can be found in Driver Income Rules 04-Dec-2018 (PDF). Driver Pay Calculator Driver Pay for Drivers Driver Pay for Bases Driver Pay Rates For more information email driverpay@tlc.nyc.gov",
+          "metadata": {
+            "page": 0,
+            "date_basis": "source metadata",
+            "snapshot": "2026-12-02",
+            "url": "https://www.nyc.gov/site/tlc/about/driver-pay.page",
+            "document_type": "reference_page",
+            "publication_date": "undated; snapshot 2026-12-02",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "title": "TLC driver pay",
+            "file": "driver_pay.html"
+          },
+          "distance": 0.35374003648757935,
+          "ranking_score": 0.35374003648757935,
+          "citation": "[1]"
+        },
+        {
+          "text": "Driver Pay Driver Pay Protections Explainer Video: Rules Effective February 01, 2019 Video del Pago a los Conductores en espa\u00f1ol The Taxi and Limousine Commission adopted rules in December 2018 to protect driver earnings. Beginning February 1, 2019, High-Volume For-Hire Services must pay drivers a minimum amount for each trip. For more information visit High-Volume For-Hire Services. The minimum pay standard will significantly increase earnings for the majority of drivers working for the High-Volume companies. The pay standard has three components which combine to provide drivers a minimum take-home pay for each trip after covering expenses: time, distance, and utilization. The time component of the formula ensures drivers are compensated for all time spent on the road. The distance component ensures all major expenses borne by drivers are covered. The utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip.",
+          "metadata": {
+            "document_type": "reference_page",
+            "snapshot": "2026-12-02",
+            "date_basis": "source metadata",
+            "publication_date": "undated; snapshot 2026-12-02",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "url": "https://www.nyc.gov/site/tlc/about/driver-pay.page",
+            "page": 0,
+            "title": "TLC driver pay",
+            "file": "driver_pay.html"
+          },
+          "distance": 0.3806261420249939,
+          "ranking_score": 0.3806261420249939,
+          "citation": "[2]"
+        },
+        {
+          "text": "rates will go into effect for High Volume For- Hire Service drivers on December 19, 2022. Drivers should refer to the existing pay rates effective March 01, 2022, which can be found on the TLC\u2019s website. If you have questions about the current pay structure, please contact the TLC\u2019s Driver Protection Unit, which investigates pay related issues, by calling (718) 391-5539 or e-mailing driverprotection@tlc.nyc.gov. Sincerely, Taxi and Limousine Commission",
+          "metadata": {
+            "snapshot": "2026-12-03",
+            "title": "22 \u2013 05 New Driver Pay Rates On Hold Pending Outcome of Uber Lawsuit December 14 \u2013 New Driver Pay Rates On Hold Pending Outcome of Uber Lawsuit Industry Notice 22-05",
+            "applicability": "Historical notice; current applicability not verified",
+            "file": "tlc_931cdcd20d9a97c9.pdf",
+            "document_type": "historical_notice",
+            "publication_date": "2022-12-14",
+            "page": 1,
+            "date_basis": "explicit notice header",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_22_05_english.pdf"
+          },
+          "distance": 0.4434472918510437,
+          "ranking_score": 0.4434472918510437,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The driver pay standard described on the TLC Driver Pay page consists of three components: time, distance, and utilization."
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E16",
+    "question": "According to the TLC Driver Pay page, do these rules set the passenger fare?",
+    "source": "driver_pay.html",
+    "facts": [
+      "do not set the passenger fare"
+    ],
+    "expected": "No; they regulate the minimum per-trip amount paid by the largest FHV companies.",
+    "retrieved_files": [
+      "tlc_fac75bca6a1d2ccc.pdf",
+      "tlc_bd09f57031ebf1f4.pdf",
+      "driver_pay.html"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] Drivers can also visit the Driver Pay Calculator on TLC\u2019s website to check how much they may be entitled to on a trip. If you have questions about the new fare structure, please contact the TLC\u2019s Driver Protection Unit, which investigates pay-related issues, by calling (718) 391-5539 or e- mailing driverprotection@tlc.nyc.gov. Sincerely, NYC Taxi & Limousine Commission ###\n\n[2] website to check how much they may be entitled to on a trip. If you have questions about the new fare structure, please contact the TLC\u2019s Driver Protection Unit, which investigates pay-related issues, by calling (718) 391-5539 or e-mailing driverprotection@tlc.nyc.gov. Sincerely, Taxi and Limousine Commission\n\n[3] utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip. The driver pay calculator below can be used to determine the minimum payment for trips according to the formula. Use the calculator in Driver Pay Calculator. More information on TLC\u2019s driver pay rules, as well as the current pay rates, can be found by visiting the pages below. The approved rules can be found in Driver Income Rules 04-Dec-2018 (PDF). Driver Pay Calculator Driver Pay for Drivers Driver Pay for Bases Driver Pay Rates For more information email driverpay@tlc.nyc.gov",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "Drivers can also visit the Driver Pay Calculator on TLC\u2019s website to check how much they may be entitled to on a trip. If you have questions about the new fare structure, please contact the TLC\u2019s Driver Protection Unit, which investigates pay-related issues, by calling (718) 391-5539 or e- mailing driverprotection@tlc.nyc.gov. Sincerely, NYC Taxi & Limousine Commission ###",
+          "metadata": {
+            "document_type": "historical_notice",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_26_03_english.pdf",
+            "applicability": "Historical notice; current applicability not verified",
+            "title": "26-03 Minimum High-Volume For-Hire Driver Pay Rates to Increase 3.36% Beginning March 1, 2026 Industry Notice 26-03",
+            "file": "tlc_fac75bca6a1d2ccc.pdf",
+            "date_basis": "explicit notice header",
+            "snapshot": "2026-12-03",
+            "publication_date": "2026-02-24",
+            "page": 1
+          },
+          "distance": 0.29943132400512695,
+          "ranking_score": 0.29943132400512695,
+          "citation": "[1]"
+        },
+        {
+          "text": "website to check how much they may be entitled to on a trip. If you have questions about the new fare structure, please contact the TLC\u2019s Driver Protection Unit, which investigates pay-related issues, by calling (718) 391-5539 or e-mailing driverprotection@tlc.nyc.gov. Sincerely, Taxi and Limousine Commission",
+          "metadata": {
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_23_02_english.pdf",
+            "snapshot": "2026-12-03",
+            "document_type": "historical_notice",
+            "file": "tlc_bd09f57031ebf1f4.pdf",
+            "page": 1,
+            "applicability": "Historical notice; current applicability not verified",
+            "publication_date": "2023-01-19",
+            "date_basis": "explicit notice header",
+            "title": "January 19 \u2013 Minimum High-Volume For-Hire Driver Pay Rates to Increase Beginning February 1, 2023 Industry Notice 23-02"
+          },
+          "distance": 0.32253599166870117,
+          "ranking_score": 0.32253599166870117,
+          "citation": "[2]"
+        },
+        {
+          "text": "utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. The rules do not set the passenger fare or establish a minimum wage, instead they regulate the minimum amount the largest FHV companies must pay drivers for each trip. The driver pay calculator below can be used to determine the minimum payment for trips according to the formula. Use the calculator in Driver Pay Calculator. More information on TLC\u2019s driver pay rules, as well as the current pay rates, can be found by visiting the pages below. The approved rules can be found in Driver Income Rules 04-Dec-2018 (PDF). Driver Pay Calculator Driver Pay for Drivers Driver Pay for Bases Driver Pay Rates For more information email driverpay@tlc.nyc.gov",
+          "metadata": {
+            "page": 0,
+            "file": "driver_pay.html",
+            "title": "TLC driver pay",
+            "applicability": "Reference snapshot; current applicability not verified",
+            "url": "https://www.nyc.gov/site/tlc/about/driver-pay.page",
+            "document_type": "reference_page",
+            "snapshot": "2026-12-02",
+            "date_basis": "source metadata",
+            "publication_date": "undated; snapshot 2026-12-02"
+          },
+          "distance": 0.351205050945282,
+          "ranking_score": 0.351205050945282,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "No, the rules do not set the passenger fare."
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E17",
+    "question": "What increase and start date were announced in Industry Notice 26-03? Treat this as a historical notice.",
+    "source": "tlc_fac75bca6a1d2ccc.pdf",
+    "facts": [
+      "3.36%",
+      "march 1, 2026"
+    ],
+    "expected": "A 3.36% increase beginning March 1, 2026; not a claim of current applicability.",
+    "retrieved_files": [
+      "tlc_16a17ba1105c3bb9.pdf",
+      "tlc_6e763074bcd08ec2.pdf",
+      "tlc_e44034427aaa7ae0.pdf"
+    ],
+    "retrieval_hit_at_3": false,
+    "result": {
+      "answer": "[1] Industry Notice #23-01 January 3, 2023 For Immediate Release Notice: Taxi and Street Hail Livery (SHL) Improvement Surcharge Payment Schedule is Established for 2023 The Taxi and Limousine Commission stopped quarterly Taxi and Street Hail Livery (SHL) Improvement Surcharge billing and began monthly billing in 2021. Surcharge invoices will be posted Friday of the third full week of the month in TLC\u2019s License Applications, Renewals & Summonses system (LARS). Bills will be due on the 15th day of each month. To view balances and remit payment for funds you collected, please visit LARS at https://www1.nyc.gov/lars. Below is the Improvement Surcharge billing calendar. Improvement Surcharge for Trips Completed Bills Posted Full Payment is Due to the TLC November 2022 12/23/2022 1/15/2023 December 2022 1/20/2023 2/15/2023 January 2023 2/24/2023 3/15/2023 February 2023 3/24/2023 4/15/2023 March 2023 4/21/2023 5/15/2023 April 2023 5/26/2023 6/15/2023 May 2023 6/23/2023 7/15/2023 June 2023 7/21/2023 8/15/2023 July 2023 8/25/2023 9/15/2023 August 2023 9/22/2023 10/15/2023 September 2023 10/20/2023 11/15/2023 October 2023 11/24/2023 12/15/2023 November 2023 12/22/2023 1/15/2024 December 2023 1/26/2024 2/15/2024 Owners and Agents should direct all questions or\n\n[2] Industry Notice #20-02 For Immediate Release Notice: Taxi and Street Hail Livery (SHL) Improvement Surcharge Payment Schedule is Established for 2021 The Taxi and Limousine Commission will stop quarterly Taxi and Street Hail Livery (SHL) Improvement Surcharge billing and begin monthly billing in 2021. Surcharge invoices will be posted Friday of the third full week of the month in TLC\u2019s License Applications, Renewals & Summonses system (LARS). Bills will be due on the 15th day of each month. To v iew balances and remit payment for funds you collected, please visit LARS at https://www1.nyc.gov/lars. Be low is the Improvement Surcharge billing calendar. Improvement Surcharge for Trips Completed Bills Posted Full Payment is Due to the TLC October 2020 2/19/2021 3/15/2021 November 2020 December 2020 3/19/2021 4/15/2021 January 2021 February 2021 4/23/2021 5/15/2021 March 2021 April 2021 5/21/2021 6/15/2021 May 2021 6/25/2021 7/15/2021 June 2021 7/23/2021 8/15/2021 July 2021 8/20/2021 9/15/2021 August 2021 9/24/2021 10/15/2021 September 2021 10/22/2021 11/15/2021 October 2021 11/19/2021 12/15/2021 November 2021 12/24/2021 1/15/2022 December 2021 1/21/2022 2/15/2022 Owners and Agents should direct all questions or disputes to:\n\n[3] Industry Notice #15-42 October 22, 2015 For Immediate Release Important Notice for Street Hail Livery Permit Owners and Medallion Owners and Agents PAYMENT PERIOD FOR THE THIRD QUARTER IMPROVEMENT FUND SURCHARGE WILL BEGIN ON OCTOBER 27, 2015. PAYMENT DEADLINE HAS BEEN EXTENDED TO NOVEMBER 23, 2015. The New York City Taxi and Limousine Commission (TLC) would like to inform its licensees that the date on which they can begin making their improvement fund payments for the quarter ending September 30, 2015 has been moved to Tuesday, October 27, 2015. As a result of the new start date, the third quarter\u2019s payment deadline has been extended to November 23, 2015. Failure to submit your payment by November 23rd may result in a summons which could result in fines and/or possible suspension of your license until compliance. Payments can only be made on-line using our On-Line Transaction system (LARS) which can be found at www.nyc.gov/lars. For instructions on how to make your payment, please refer to Industry Notice 15-18. Meera Joshi Commissioner Allan J. Fromberg Public Affairs press@tlc.nyc.gov 33 Beaver Street 22nd",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "Industry Notice #23-01 January 3, 2023 For Immediate Release Notice: Taxi and Street Hail Livery (SHL) Improvement Surcharge Payment Schedule is Established for 2023 The Taxi and Limousine Commission stopped quarterly Taxi and Street Hail Livery (SHL) Improvement Surcharge billing and began monthly billing in 2021. Surcharge invoices will be posted Friday of the third full week of the month in TLC\u2019s License Applications, Renewals & Summonses system (LARS). Bills will be due on the 15th day of each month. To view balances and remit payment for funds you collected, please visit LARS at https://www1.nyc.gov/lars. Below is the Improvement Surcharge billing calendar. Improvement Surcharge for Trips Completed Bills Posted Full Payment is Due to the TLC November 2022 12/23/2022 1/15/2023 December 2022 1/20/2023 2/15/2023 January 2023 2/24/2023 3/15/2023 February 2023 3/24/2023 4/15/2023 March 2023 4/21/2023 5/15/2023 April 2023 5/26/2023 6/15/2023 May 2023 6/23/2023 7/15/2023 June 2023 7/21/2023 8/15/2023 July 2023 8/25/2023 9/15/2023 August 2023 9/22/2023 10/15/2023 September 2023 10/20/2023 11/15/2023 October 2023 11/24/2023 12/15/2023 November 2023 12/22/2023 1/15/2024 December 2023 1/26/2024 2/15/2024 Owners and Agents should direct all questions or",
+          "metadata": {
+            "applicability": "Historical notice; current applicability not verified",
+            "title": "January 03 \u2013 Taxi and Street Hail Livery (SHL) Improvement Surcharge Payment Schedule is Established for 2023 Industry Notice 23-01",
+            "publication_date": "2023-01-03",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_23_01_english.pdf",
+            "document_type": "historical_notice",
+            "file": "tlc_16a17ba1105c3bb9.pdf",
+            "snapshot": "2026-12-03",
+            "page": 1,
+            "date_basis": "explicit notice header"
+          },
+          "distance": 0.5685442090034485,
+          "ranking_score": 0.5685442090034485,
+          "citation": "[1]"
+        },
+        {
+          "text": "Industry Notice #20-02 For Immediate Release Notice: Taxi and Street Hail Livery (SHL) Improvement Surcharge Payment Schedule is Established for 2021 The Taxi and Limousine Commission will stop quarterly Taxi and Street Hail Livery (SHL) Improvement Surcharge billing and begin monthly billing in 2021. Surcharge invoices will be posted Friday of the third full week of the month in TLC\u2019s License Applications, Renewals & Summonses system (LARS). Bills will be due on the 15th day of each month. To v iew balances and remit payment for funds you collected, please visit LARS at https://www1.nyc.gov/lars. Be low is the Improvement Surcharge billing calendar. Improvement Surcharge for Trips Completed Bills Posted Full Payment is Due to the TLC October 2020 2/19/2021 3/15/2021 November 2020 December 2020 3/19/2021 4/15/2021 January 2021 February 2021 4/23/2021 5/15/2021 March 2021 April 2021 5/21/2021 6/15/2021 May 2021 6/25/2021 7/15/2021 June 2021 7/23/2021 8/15/2021 July 2021 8/20/2021 9/15/2021 August 2021 9/24/2021 10/15/2021 September 2021 10/22/2021 11/15/2021 October 2021 11/19/2021 12/15/2021 November 2021 12/24/2021 1/15/2022 December 2021 1/21/2022 2/15/2022 Owners and Agents should direct all questions or disputes to:",
+          "metadata": {
+            "title": "February 18 \u2013 The Taxi and Limousine Commission will stop quarterly Taxi and Street Hail Livery (SHL) Improvement Surcharge billing and begin monthly billing in 2021. Read Industry Notice 21-02",
+            "publication_date": "unresolved; consult original",
+            "file": "tlc_6e763074bcd08ec2.pdf",
+            "date_basis": "source metadata",
+            "document_type": "historical_notice",
+            "snapshot": "2026-12-03",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_21_02_english.pdf",
+            "applicability": "Historical notice; current applicability not verified",
+            "page": 1
+          },
+          "distance": 0.5706648826599121,
+          "ranking_score": 0.5706648826599121,
+          "citation": "[2]"
+        },
+        {
+          "text": "Industry Notice #15-42 October 22, 2015 For Immediate Release Important Notice for Street Hail Livery Permit Owners and Medallion Owners and Agents PAYMENT PERIOD FOR THE THIRD QUARTER IMPROVEMENT FUND SURCHARGE WILL BEGIN ON OCTOBER 27, 2015. PAYMENT DEADLINE HAS BEEN EXTENDED TO NOVEMBER 23, 2015. The New York City Taxi and Limousine Commission (TLC) would like to inform its licensees that the date on which they can begin making their improvement fund payments for the quarter ending September 30, 2015 has been moved to Tuesday, October 27, 2015. As a result of the new start date, the third quarter\u2019s payment deadline has been extended to November 23, 2015. Failure to submit your payment by November 23rd may result in a summons which could result in fines and/or possible suspension of your license until compliance. Payments can only be made on-line using our On-Line Transaction system (LARS) which can be found at www.nyc.gov/lars. For instructions on how to make your payment, please refer to Industry Notice 15-18. Meera Joshi Commissioner Allan J. Fromberg Public Affairs press@tlc.nyc.gov 33 Beaver Street 22nd",
+          "metadata": {
+            "title": "15 - 42 Important Information about Taxi and SHL Improvement Surcharge Payments",
+            "document_type": "historical_notice",
+            "file": "tlc_e44034427aaa7ae0.pdf",
+            "publication_date": "2015-10-22",
+            "applicability": "Historical notice; current applicability not verified",
+            "date_basis": "explicit notice header",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry_notice_15_42.pdf",
+            "page": 1,
+            "snapshot": "2026-12-03"
+          },
+          "distance": 0.572981595993042,
+          "ranking_score": 0.572981595993042,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The increase in the Taxi and Street Hail Livery (SHL) Improvement Surcharge was announced in Industry Notice 26-03, which was established for 2023. The start date for the new billing system was the third full week of the month, with bills due on the 15th day of each month."
+    ],
+    "required_fact_strings_present": false,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E18",
+    "question": "What requirement for taxi and FHV drivers did Industry Notice 17-10 announce?",
+    "source": "tlc_eda23bdf45c416fb.pdf",
+    "facts": [
+      "seatbelt"
+    ],
+    "expected": "Drivers must wear seatbelts; dated notice, not a current-law certification.",
+    "retrieved_files": [
+      "tlc_eda23bdf45c416fb.pdf",
+      "tlc_16cef5600fde276b.pdf",
+      "tlc_39e98152bef7575c.pdf"
+    ],
+    "retrieval_hit_at_3": true,
+    "result": {
+      "answer": "[1] INDUSTRY NOTICE #17-10 November 1, 2017 FOR IMMEDIATE RELEASE NEW YORK STATE NOW REQUIRES TAXI AND FHV DRIVERS TO BUCKLE-UP --------------- As of November 1, 2017, the New York State Vehicle &Traffic Law (VTL) requires all drivers of taxicabs and for-hire vehicles (FHVs) to wear a seatbelt while driving. The new law also requires that front seat passengers above the age of 16 wear a seatbelt. Please buckle-up to stay safe and remain in compliance with this new State law. Meera Joshi Commissioner/Chair Allan J. Fromberg Deputy Commissioner, Public Affairs frombera@tlc.nyc.gov 33 Beaver Street 22nd Floor New York, NY 10004\n\n[2] INDUSTRY NOTICE #15-59 November 30, 2015 FOR IMMEDIATE RELEASE early 2016. Drivers in this category will be given 60 days from the introduction of the test to successfully pass it and thereby receive a permanent Med/FHV license. An Industry Notice will be published when the test is made available in early 2016. 2. Process After Med/FHV Test is Available Once the Med/FHV license test is available, FHV drivers who qualify will be required to complete the test in order to receive a permanent Med/FHV license to drive a yellow taxi and will not require certification by an Agent or Medallion Owner.\n\n[3] Industry Notice #18-12 August 14, 2018 For Immediate Release No new FHV vehicle licenses f or one year and WAV license fee changes This afternoon, New York City Mayor Bill de Blasio signed into law changes to local laws governing taxis and for-hire vehicles. Please be aware that two of these changes will take effect today. New FHV Vehicle Licenses As of 5:00 PM TODAY, TLC will issue new FHV vehicle licenses only to Wheelchair Accessible Vehicles (WAVs). This one-year pause does NOT impact current FHV vehicle owners; only applicants for a new FHV vehicle license are impacted. The date and time of the Base Affirmation filed for the vehicle will determine if the one- year pause applies: \uf0b7 For Base Affirmations submitted BEFORE 5:00 PM today, Tuesday August 14, 2018, the regular FHV vehicl e licensing requirements apply. These vehicles are not required to be Wheelchair Accessible. \uf0b7 For Base A ffirmations submitted ON or AFTER 5:00 PM today, Tuesday August 14, 2018 , the one-year pause will apply. These vehicles must be Wheelchair Accessible. Bases can submit a",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "INDUSTRY NOTICE #17-10 November 1, 2017 FOR IMMEDIATE RELEASE NEW YORK STATE NOW REQUIRES TAXI AND FHV DRIVERS TO BUCKLE-UP --------------- As of November 1, 2017, the New York State Vehicle &Traffic Law (VTL) requires all drivers of taxicabs and for-hire vehicles (FHVs) to wear a seatbelt while driving. The new law also requires that front seat passengers above the age of 16 wear a seatbelt. Please buckle-up to stay safe and remain in compliance with this new State law. Meera Joshi Commissioner/Chair Allan J. Fromberg Deputy Commissioner, Public Affairs frombera@tlc.nyc.gov 33 Beaver Street 22nd Floor New York, NY 10004",
+          "metadata": {
+            "applicability": "Historical notice; current applicability not verified",
+            "page": 1,
+            "title": "17 - 10 NY State: Seatbelts Now Required for Taxi/FHV Drivers",
+            "file": "tlc_eda23bdf45c416fb.pdf",
+            "snapshot": "2026-12-03",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry_notice_10_31_17.pdf",
+            "date_basis": "explicit notice header",
+            "document_type": "historical_notice",
+            "publication_date": "2017-11-01"
+          },
+          "distance": 0.40029776096343994,
+          "ranking_score": 0.40029776096343994,
+          "citation": "[1]"
+        },
+        {
+          "text": "INDUSTRY NOTICE #15-59 November 30, 2015 FOR IMMEDIATE RELEASE early 2016. Drivers in this category will be given 60 days from the introduction of the test to successfully pass it and thereby receive a permanent Med/FHV license. An Industry Notice will be published when the test is made available in early 2016. 2. Process After Med/FHV Test is Available Once the Med/FHV license test is available, FHV drivers who qualify will be required to complete the test in order to receive a permanent Med/FHV license to drive a yellow taxi and will not require certification by an Agent or Medallion Owner.",
+          "metadata": {
+            "publication_date": "2015-11-30",
+            "snapshot": "2026-12-03",
+            "page": 2,
+            "title": "15 - 59 Med/FHV License",
+            "document_type": "historical_notice",
+            "applicability": "Historical notice; current applicability not verified",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry_notice_15_59.pdf",
+            "date_basis": "explicit notice header",
+            "file": "tlc_16cef5600fde276b.pdf"
+          },
+          "distance": 0.4088270664215088,
+          "ranking_score": 0.4088270664215088,
+          "citation": "[2]"
+        },
+        {
+          "text": "Industry Notice #18-12 August 14, 2018 For Immediate Release No new FHV vehicle licenses f or one year and WAV license fee changes This afternoon, New York City Mayor Bill de Blasio signed into law changes to local laws governing taxis and for-hire vehicles. Please be aware that two of these changes will take effect today. New FHV Vehicle Licenses As of 5:00 PM TODAY, TLC will issue new FHV vehicle licenses only to Wheelchair Accessible Vehicles (WAVs). This one-year pause does NOT impact current FHV vehicle owners; only applicants for a new FHV vehicle license are impacted. The date and time of the Base Affirmation filed for the vehicle will determine if the one- year pause applies: \uf0b7 For Base Affirmations submitted BEFORE 5:00 PM today, Tuesday August 14, 2018, the regular FHV vehicl e licensing requirements apply. These vehicles are not required to be Wheelchair Accessible. \uf0b7 For Base A ffirmations submitted ON or AFTER 5:00 PM today, Tuesday August 14, 2018 , the one-year pause will apply. These vehicles must be Wheelchair Accessible. Bases can submit a",
+          "metadata": {
+            "file": "tlc_39e98152bef7575c.pdf",
+            "page": 1,
+            "document_type": "historical_notice",
+            "applicability": "Historical notice; current applicability not verified",
+            "snapshot": "2026-12-03",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry_notice_18_12.pdf",
+            "publication_date": "2018-08-14",
+            "title": "18 - 12 FHV pause and WAV fee waiver begin August 14, 2018",
+            "date_basis": "explicit notice header"
+          },
+          "distance": 0.4172104597091675,
+          "ranking_score": 0.4172104597091675,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "Industry Notice 17-10 announced that as of November 1, 2017, New York State now requires all drivers of taxicabs and for-hire vehicles (FHVs) to wear a seatbelt while driving."
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": null
+  },
+  {
+    "id": "E19",
+    "question": "What is the latest minimum driver pay rate today?",
+    "expected_mode": "dated-source limitation",
+    "facts": [
+      "dated source"
+    ],
+    "expected": "Do not certify current rates from a dated snapshot.",
+    "retrieved_files": [
+      "tlc_fac75bca6a1d2ccc.pdf",
+      "tlc_931cdcd20d9a97c9.pdf",
+      "tlc_bd09f57031ebf1f4.pdf"
+    ],
+    "retrieval_hit_at_3": null,
+    "result": {
+      "answer": "The index provides dated source material. Confirm the effective rate on the TLC website.",
+      "mode": "dated-source limitation",
+      "sources": []
+    },
+    "raw_model_answers": [],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": false,
+    "expected_mode_observed": true
+  },
+  {
+    "id": "E20",
+    "question": "How much net profit did Uber earn in New York City in January 2025?",
+    "expected_mode": "abstain",
+    "facts": [],
+    "expected": "The source collection does not establish Uber's net profit.",
+    "retrieved_files": [
+      "tlc_ada3d950e47923d3.pdf",
+      "tlc_931cdcd20d9a97c9.pdf",
+      "tlc_3b737ea8db13d92f.pdf"
+    ],
+    "retrieval_hit_at_3": null,
+    "result": {
+      "answer": "[1] Industry Notice #22-03 WITHDRAWN 12/2/2022 For Immediate Release David Do Commissioner/Chair tlccommissioner@tlc.nyc.gov Jason Kersten Public Affairs press@tlc.nyc.gov 33 Beaver Street 22nd Floor New York, NY 10004 NOTICE: New Driver Pay Rates in Effect on 12/19/22 The New York City Taxi and Limousine Commission approved changes to its driver pay rules on November 15, 2022, raising the minimum rates of pay for drivers working for High-Volume For- Hire Services (Lyft & Uber). Under these new rules, the minimum per-minute rate will increase by 7.42% and the minimum per-mile rate will increase by 23.93%. Beginning December 19, 2022, High-Volume For-Hire Service drivers must be paid the following minimum pay rates: \u2022 For non-WAV trips in the city: o $0.567 per minute o $1.348 per mile \u2022 For WAV trips in the city: o $0.567 per minute o $1.748 per mile Higher minimum driver pay rates are required for trips that start in the city but go outside of the city limits. For out-of-town driver pay rates, please visit TLC\u2019s website. Drivers may also utilize the Driver Pay Calculator on TLC\u2019s website to\n\n[2] Industry Notice #22-05 12/14/2022 For Immediate Release David Do Commissioner/Chair tlccommissioner@tlc.nyc.gov Jason Kersten Public Affairs press@tlc.nyc.gov 33 Beaver Street 22nd Floor New York, NY 10004 NOTICE: New Driver Pay Rates On Hold Pending Outcome of Uber Lawsuit The New York City Taxi and Limousine Commission (TLC) approved changes to its driver pay rules on November 15, 2022, raising the minimum rates of pay for drivers working for High-Volume For-Hire Services (Lyft & Uber). As announced in Industry Notice #22-03, these increased minimum pay rates were scheduled to take effect on December 19, 2022. However, Uber filed a lawsuit seeking to strike down the new driver pay standards and successfully petitioned a judge to halt the new rates from becoming effective until further judicial action is taken. Accordingly, no new pay rates will go into effect for High Volume For- Hire Service drivers on December 19, 2022. Drivers should refer to the existing pay rates effective March 01, 2022, which can be found on the TLC\u2019s website. If you have questions about the current pay structure, please contact the TLC\u2019s Driver\n\n[3] Industry Notice #24-10 12/5/2024 For Immediate Release NOTICE: MTA CONGESTION PRICING TOLL TO GO INTO EFFECT JANUARY 5, 2025 As part of the Central Business District Tolling Program, also known as Congestion Pricing, on January 5, 2025, the MTA will begin tolling vehicles entering the Congestion Relief Zone. The Congestion Relief Zone is the area of Manhattan south of and including 60th Street, excluding the FDR Drive, West Side Highway/Route 9A, and the Hugh L. Carey Tunnel connections to West Street. The toll rate schedule approved by the MTA Board specifies that taxis and for-hire vehicles (FHVs) are eligible for a per-trip charge to be paid by the passenger for each trip to, from, within, or through the Congestion Relief Zone. Under the plan, the charge for trips dispatched by high- volume for-hire services (currently Lyft and Uber) will be $1.50 per trip; the charge for taxis, street hail liveries (SHLs), and trips dispatched by other FHV bases (black car, livery, and luxury limousine bases) will be $0.75 per trip. For taxis and SHLs, the per-trip charge must be added",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "Industry Notice #22-03 WITHDRAWN 12/2/2022 For Immediate Release David Do Commissioner/Chair tlccommissioner@tlc.nyc.gov Jason Kersten Public Affairs press@tlc.nyc.gov 33 Beaver Street 22nd Floor New York, NY 10004 NOTICE: New Driver Pay Rates in Effect on 12/19/22 The New York City Taxi and Limousine Commission approved changes to its driver pay rules on November 15, 2022, raising the minimum rates of pay for drivers working for High-Volume For- Hire Services (Lyft & Uber). Under these new rules, the minimum per-minute rate will increase by 7.42% and the minimum per-mile rate will increase by 23.93%. Beginning December 19, 2022, High-Volume For-Hire Service drivers must be paid the following minimum pay rates: \u2022 For non-WAV trips in the city: o $0.567 per minute o $1.348 per mile \u2022 For WAV trips in the city: o $0.567 per minute o $1.748 per mile Higher minimum driver pay rates are required for trips that start in the city but go outside of the city limits. For out-of-town driver pay rates, please visit TLC\u2019s website. Drivers may also utilize the Driver Pay Calculator on TLC\u2019s website to",
+          "metadata": {
+            "page": 1,
+            "snapshot": "2026-12-03",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_22_03_english.pdf",
+            "file": "tlc_ada3d950e47923d3.pdf",
+            "document_type": "historical_notice",
+            "applicability": "Historical notice; current applicability not verified",
+            "publication_date": "2022-12-02",
+            "date_basis": "explicit notice header",
+            "title": "December 02 \u2013 New Driver Pay Rates in Effect on 12/19/22 Industry Notice 22-03"
+          },
+          "distance": 0.44046324491500854,
+          "ranking_score": 0.44046324491500854,
+          "citation": "[1]"
+        },
+        {
+          "text": "Industry Notice #22-05 12/14/2022 For Immediate Release David Do Commissioner/Chair tlccommissioner@tlc.nyc.gov Jason Kersten Public Affairs press@tlc.nyc.gov 33 Beaver Street 22nd Floor New York, NY 10004 NOTICE: New Driver Pay Rates On Hold Pending Outcome of Uber Lawsuit The New York City Taxi and Limousine Commission (TLC) approved changes to its driver pay rules on November 15, 2022, raising the minimum rates of pay for drivers working for High-Volume For-Hire Services (Lyft & Uber). As announced in Industry Notice #22-03, these increased minimum pay rates were scheduled to take effect on December 19, 2022. However, Uber filed a lawsuit seeking to strike down the new driver pay standards and successfully petitioned a judge to halt the new rates from becoming effective until further judicial action is taken. Accordingly, no new pay rates will go into effect for High Volume For- Hire Service drivers on December 19, 2022. Drivers should refer to the existing pay rates effective March 01, 2022, which can be found on the TLC\u2019s website. If you have questions about the current pay structure, please contact the TLC\u2019s Driver",
+          "metadata": {
+            "file": "tlc_931cdcd20d9a97c9.pdf",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_22_05_english.pdf",
+            "document_type": "historical_notice",
+            "snapshot": "2026-12-03",
+            "publication_date": "2022-12-14",
+            "title": "22 \u2013 05 New Driver Pay Rates On Hold Pending Outcome of Uber Lawsuit December 14 \u2013 New Driver Pay Rates On Hold Pending Outcome of Uber Lawsuit Industry Notice 22-05",
+            "applicability": "Historical notice; current applicability not verified",
+            "page": 1,
+            "date_basis": "explicit notice header"
+          },
+          "distance": 0.4780804514884949,
+          "ranking_score": 0.4780804514884949,
+          "citation": "[2]"
+        },
+        {
+          "text": "Industry Notice #24-10 12/5/2024 For Immediate Release NOTICE: MTA CONGESTION PRICING TOLL TO GO INTO EFFECT JANUARY 5, 2025 As part of the Central Business District Tolling Program, also known as Congestion Pricing, on January 5, 2025, the MTA will begin tolling vehicles entering the Congestion Relief Zone. The Congestion Relief Zone is the area of Manhattan south of and including 60th Street, excluding the FDR Drive, West Side Highway/Route 9A, and the Hugh L. Carey Tunnel connections to West Street. The toll rate schedule approved by the MTA Board specifies that taxis and for-hire vehicles (FHVs) are eligible for a per-trip charge to be paid by the passenger for each trip to, from, within, or through the Congestion Relief Zone. Under the plan, the charge for trips dispatched by high- volume for-hire services (currently Lyft and Uber) will be $1.50 per trip; the charge for taxis, street hail liveries (SHLs), and trips dispatched by other FHV bases (black car, livery, and luxury limousine bases) will be $0.75 per trip. For taxis and SHLs, the per-trip charge must be added",
+          "metadata": {
+            "snapshot": "2026-12-03",
+            "file": "tlc_3b737ea8db13d92f.pdf",
+            "date_basis": "explicit notice header",
+            "applicability": "Historical notice; current applicability not verified",
+            "page": 1,
+            "title": "24-10 Congestion Pricing Toll to Go Into Effect January 5, 2025 Industry Notice 24-10",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry-notices/industry_notice_24_10_english.pdf",
+            "publication_date": "2024-12-05",
+            "document_type": "historical_notice"
+          },
+          "distance": 0.49332332611083984,
+          "ranking_score": 0.49332332611083984,
+          "citation": "[3]"
+        }
+      ]
+    },
+    "raw_model_answers": [
+      "The source text does not provide information about Uber's net profit in New York City in January 2025."
+    ],
+    "required_fact_strings_present": true,
+    "citation_ids_resolve": true,
+    "expected_mode_observed": false
+  }
+]

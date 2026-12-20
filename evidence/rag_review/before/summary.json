@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-12-04T19:36:24.986554+00:00",
+  "protocol": "Twenty project-authored questions fixed before the corpus cleanup. This is a development evaluation, not an independent external benchmark. Expected facts are taken from the bundled original sources. Do not tune on the evaluation results and then label the same set held-out.",
+  "dataset_sha256": "4368536ac321778fec161aff2176ab2fdf3f962b949ea82eb20c796c244643e5",
+  "questions": 20,
+  "retrieval_cases": 18,
+  "retrieval_hits_at_3": 14,
+  "generation_enabled": false,
+  "interpretation": "Fact-string and citation-ID checks are diagnostics, not semantic correctness or citation-support judgments."
+}

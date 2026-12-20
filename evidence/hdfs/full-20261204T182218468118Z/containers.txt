@@ -1,0 +1,3 @@
+NAME                      IMAGE                 COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+uber-bigdata-datanode-1   apache/hadoop:3.4.2   "/opt/hadoop/bin/hdf…"   datanode   20 minutes ago   Up 20 minutes             
+uber-bigdata-namenode-1   apache/hadoop:3.4.2   "/bin/bash -c 'set -…"   namenode   20 minutes ago   Up 20 minutes (healthy)   127.0.0.1:9870->9870/tcp

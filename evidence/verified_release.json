@@ -1,0 +1,86 @@
+{
+  "archive_sha256": "126ccf6255d9bc62c5f99c6a0b9286d3dd17eae1ae986c50b94f4cc61d73bc71",
+  "tests": {
+    "tests": 35,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "runs": {
+    "sample": {
+      "status": {
+        "run_id": "sample-20261204T181638738296Z",
+        "scope": "sample",
+        "status": "passed",
+        "started_utc": "2026-12-04T18:16:38.738889+00:00",
+        "warehouse_loaded": true,
+        "hdfs_root": "hdfs://namenode:8020/uber-nyc/sample-20261204T181638738296Z",
+        "reconciliation": "All cells checked by src.pipeline.load_spark_rollup",
+        "input_rows": 415152,
+        "accepted_rows": 415080,
+        "spark_seconds": 76.62,
+        "finished_utc": "2026-12-04T18:19:13.530044+00:00",
+        "total_seconds": 154.79
+      },
+      "metrics": {
+        "input": "hdfs://namenode:8020/uber-nyc/sample-20261204T181638738296Z/raw",
+        "output": "hdfs://namenode:8020/uber-nyc/sample-20261204T181638738296Z/output",
+        "input_rows": 415152,
+        "engine": "3.5.3",
+        "quality": {
+          "accepted": 415080,
+          "invalid_distance": 5,
+          "invalid_money": 67
+        },
+        "aggregate_trips": 415080,
+        "driver_pay_sum": 8341234.56000001,
+        "valid_wait_rows": 410537,
+        "seconds": 76.62,
+        "written": true
+      },
+      "input_metadata": {
+        "input_rows": 415152
+      },
+      "event_log_files": 0
+    },
+    "full": {
+      "status": {
+        "run_id": "full-20261204T182218468118Z",
+        "scope": "full",
+        "status": "passed",
+        "started_utc": "2026-12-04T18:22:18.468353+00:00",
+        "warehouse_loaded": false,
+        "hdfs_root": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z",
+        "scope_detail": "Full two-month quality scan and zone-hour aggregation on HDFS input; no full trip warehouse load",
+        "input_rows": 41474517,
+        "accepted_rows": 41468602,
+        "spark_seconds": 819.93,
+        "finished_utc": "2026-12-04T18:36:46.047672+00:00",
+        "total_seconds": 867.58
+      },
+      "metrics": {
+        "input": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw",
+        "output": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/output",
+        "input_rows": 41474517,
+        "engine": "3.5.3",
+        "quality": {
+          "accepted": 41468602,
+          "invalid_distance": 141,
+          "invalid_money": 5720,
+          "invalid_duration": 54
+        },
+        "aggregate_trips": 41468602,
+        "driver_pay_sum": 834138603.9900007,
+        "valid_wait_rows": 41017574,
+        "seconds": 819.93,
+        "written": false
+      },
+      "input_metadata": {
+        "input_rows": 41474517
+      },
+      "event_log_files": 0
+    }
+  },
+  "screenshots": "Original screenshots supplied during the EC2 deployment session.",
+  "event_logs": "Directories exist but contain no event files in the downloaded archive. Logs and metrics are included."
+}

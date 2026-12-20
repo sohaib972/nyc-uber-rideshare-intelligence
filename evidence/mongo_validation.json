@@ -1,0 +1,14 @@
+{
+  "mongodb_version": "8.0.16",
+  "mongodb_drivers": 100,
+  "mongodb_vehicles": 120,
+  "mongodb_sessions": 4027,
+  "mongodb_zones": 263,
+  "calendar_days": 62,
+  "daily_min": 48,
+  "daily_max": 74,
+  "reserve_sessions": 427,
+  "nested_schema_validation": "rejected malformed document",
+  "referential_checks": "passed",
+  "repeat_load": "counts unchanged"
+}

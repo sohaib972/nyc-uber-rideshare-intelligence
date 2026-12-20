@@ -1,0 +1,9 @@
+{
+  "compose_schema": "passed",
+  "hadoop_xml": "passed",
+  "python_syntax": "passed",
+  "evidence_packaging_regression": "passed",
+  "docker_execution": "not run locally; AWS validation pending",
+  "hadoop_image": "apache/hadoop:3.4.2 tag verified active",
+  "spark_image": "apache/spark:3.5.3 tag verified active"
+}

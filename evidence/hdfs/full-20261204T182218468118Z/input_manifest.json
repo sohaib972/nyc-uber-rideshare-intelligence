@@ -1,0 +1,14 @@
+[
+  {
+    "path": "data/raw/fhvhv_tripdata_2024-12.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2024-12.parquet",
+    "sha256": "dcf0885722bc76ab7b5f22a23b784513caf7e7c2b23381ed854610c436c48887",
+    "bytes": 507534115
+  },
+  {
+    "path": "data/raw/fhvhv_tripdata_2025-01.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2025-01.parquet",
+    "sha256": "fcdef276f4e9887f2beab30590165cdea74caef50a1313d71fa01ff6afacca3a",
+    "bytes": 491076642
+  }
+]

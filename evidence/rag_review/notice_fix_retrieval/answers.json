@@ -1,0 +1,308 @@
+[
+  {
+    "id": "E01",
+    "question": "Which event is timestamped by request_datetime?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "passenger requested"
+    ],
+    "expected": "The time the passenger requested pickup.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_e6e1c13841563d73.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E02",
+    "question": "For which vehicles is on_scene_datetime recorded, and what event does it describe?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "driver arrived",
+      "accessible"
+    ],
+    "expected": "Driver arrival at pickup; accessible vehicles only.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "trip_records.html",
+      "trip_records.html"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E03",
+    "question": "In the trip dictionary, what does originating_base_num identify?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "original trip request"
+    ],
+    "expected": "The base that received the original request.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "trip_records.html"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E04",
+    "question": "What unit is used for trip_time?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "seconds"
+    ],
+    "expected": "Seconds of passenger-trip time.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "trip_records.html",
+      "driver_pay.html"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E05",
+    "question": "Does trip_miles describe the passenger trip or a driver's whole shift?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "passenger trip"
+    ],
+    "expected": "Passenger-trip miles, not full-shift distance.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "tlc_335330446e878fef.pdf",
+      "driver_pay.html"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E06",
+    "question": "Which charges have not yet been added to base_passenger_fare?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "before",
+      "tolls",
+      "tips",
+      "taxes",
+      "fees"
+    ],
+    "expected": "Base fare before tolls, tips, taxes and fees.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "tlc_0a9ec4701d156c5f.pdf",
+      "tlc_335330446e878fef.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E07",
+    "question": "In the TLC dictionary, whose payments are recorded as tips?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "tips",
+      "passenger"
+    ],
+    "expected": "Tips received from the passenger.",
+    "retrieved_files": [
+      "tlc_0a9ec4701d156c5f.pdf",
+      "tlc_fac75bca6a1d2ccc.pdf",
+      "hvfhs_dictionary.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E08",
+    "question": "What does the bcf amount represent in a trip record?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "black car fund"
+    ],
+    "expected": "Amount collected for the Black Car Fund.",
+    "retrieved_files": [
+      "trip_records.html",
+      "hvfhs_dictionary.pdf",
+      "tlc_0a9ec4701d156c5f.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E09",
+    "question": "Which tax is measured by sales_tax?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "nys sales tax"
+    ],
+    "expected": "New York State sales tax collected on the trip.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_e6e1c13841563d73.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E10",
+    "question": "Can shared_request_flag be Y even if no match occurred? Explain the definition.",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "regardless",
+      "matched"
+    ],
+    "expected": "Yes; agreement to a shared ride is recorded regardless of matching.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_e6050db460fa2d40.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E11",
+    "question": "What distinguishes shared_match_flag from an agreement to pool?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "share the vehicle",
+      "booked separately"
+    ],
+    "expected": "Actual sharing with a separately booking passenger at some point in the trip.",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_55e29a9efd2a6e2b.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E12",
+    "question": "Which agency is referenced by access_a_ride_flag?",
+    "source": "hvfhs_dictionary.pdf",
+    "facts": [
+      "metropolitan transportation authority"
+    ],
+    "expected": "The Metropolitan Transportation Authority (MTA).",
+    "retrieved_files": [
+      "hvfhs_dictionary.pdf",
+      "hvfhs_dictionary.pdf",
+      "tlc_a56ca3b8cbfcb1c7.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E13",
+    "question": "In what file format does TLC publish the large trip datasets?",
+    "source": "trip_records.html",
+    "facts": [
+      "parquet"
+    ],
+    "expected": "PARQUET.",
+    "retrieved_files": [
+      "trip_records.html",
+      "trip_records.html",
+      "hvfhs_dictionary.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E14",
+    "question": "Since which year have high-volume FHV trips been published as a separate dataset?",
+    "source": "trip_records.html",
+    "facts": [
+      "2019"
+    ],
+    "expected": "2019.",
+    "retrieved_files": [
+      "trip_records.html",
+      "hvfhs_dictionary.pdf",
+      "trip_records.html"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E15",
+    "question": "What three components form the driver pay standard described on the TLC Driver Pay page?",
+    "source": "driver_pay.html",
+    "facts": [
+      "time",
+      "distance",
+      "utilization"
+    ],
+    "expected": "Time, distance and utilization.",
+    "retrieved_files": [
+      "driver_pay.html",
+      "tlc_fac75bca6a1d2ccc.pdf",
+      "driver_pay.html"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E16",
+    "question": "According to the TLC Driver Pay page, do these rules set the passenger fare?",
+    "source": "driver_pay.html",
+    "facts": [
+      "do not set the passenger fare"
+    ],
+    "expected": "No; they regulate the minimum per-trip amount paid by the largest FHV companies.",
+    "retrieved_files": [
+      "tlc_fac75bca6a1d2ccc.pdf",
+      "driver_pay.html",
+      "tlc_ada3d950e47923d3.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E17",
+    "question": "What increase and start date were announced in Industry Notice 26-03? Treat this as a historical notice.",
+    "source": "tlc_fac75bca6a1d2ccc.pdf",
+    "facts": [
+      "3.36%",
+      "march 1, 2026"
+    ],
+    "expected": "A 3.36% increase beginning March 1, 2026; not a claim of current applicability.",
+    "retrieved_files": [
+      "tlc_fac75bca6a1d2ccc.pdf",
+      "tlc_fac75bca6a1d2ccc.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E18",
+    "question": "What requirement for taxi and FHV drivers did Industry Notice 17-10 announce?",
+    "source": "tlc_eda23bdf45c416fb.pdf",
+    "facts": [
+      "seatbelt"
+    ],
+    "expected": "Drivers must wear seatbelts; dated notice, not a current-law certification.",
+    "retrieved_files": [
+      "tlc_eda23bdf45c416fb.pdf"
+    ],
+    "retrieval_hit_at_3": true
+  },
+  {
+    "id": "E19",
+    "question": "What is the latest minimum driver pay rate today?",
+    "expected_mode": "dated-source limitation",
+    "facts": [
+      "dated source"
+    ],
+    "expected": "Do not certify current rates from a dated snapshot.",
+    "retrieved_files": [
+      "tlc_931cdcd20d9a97c9.pdf",
+      "tlc_fac75bca6a1d2ccc.pdf",
+      "tlc_ada3d950e47923d3.pdf"
+    ],
+    "retrieval_hit_at_3": null
+  },
+  {
+    "id": "E20",
+    "question": "How much net profit did Uber earn in New York City in January 2025?",
+    "expected_mode": "abstain",
+    "facts": [],
+    "expected": "The source collection does not establish Uber's net profit.",
+    "retrieved_files": [
+      "tlc_ada3d950e47923d3.pdf",
+      "tlc_931cdcd20d9a97c9.pdf",
+      "tlc_3b737ea8db13d92f.pdf"
+    ],
+    "retrieval_hit_at_3": null
+  }
+]

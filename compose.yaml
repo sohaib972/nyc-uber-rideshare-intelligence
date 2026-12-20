@@ -1,0 +1,71 @@
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
+      MYSQL_DATABASE: uber_ops
+    ports: ["127.0.0.1:3306:3306"]
+    volumes: ["mysql-data:/var/lib/mysql"]
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -uroot -p$$MYSQL_ROOT_PASSWORD"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+  mongo:
+    image: mongo:8.0
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: project
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD:?Set MONGO_PASSWORD in .env}
+    ports: ["127.0.0.1:27017:27017"]
+    volumes: ["mongo-data:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+  etl:
+    build: .
+    command: ["python", "scripts/bootstrap.py", "--backends"]
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_USER: root
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MONGO_URI: mongodb://project:${MONGO_PASSWORD}@mongo:27017/?authSource=admin
+      APP_MYSQL_PASSWORD: ${APP_MYSQL_PASSWORD:?Set APP_MYSQL_PASSWORD in .env}
+      APP_MONGO_PASSWORD: ${APP_MONGO_PASSWORD:?Set APP_MONGO_PASSWORD in .env}
+    volumes: ["./data:/project/data", "./build:/project/build", "./models:/project/models"]
+    depends_on:
+      mysql: {condition: service_healthy}
+      mongo: {condition: service_healthy}
+  app:
+    build: .
+    ports: ["127.0.0.1:8501:8501"]
+    environment:
+      BACKEND_MODE: live
+      MYSQL_HOST: mysql
+      APP_MYSQL_PASSWORD: ${APP_MYSQL_PASSWORD}
+      APP_MONGO_HOST: mongo
+      APP_MONGO_PASSWORD: ${APP_MONGO_PASSWORD}
+      LOCAL_LLM_URL: http://ollama:11434/v1/chat/completions
+      LOCAL_LLM_MODEL: ${LOCAL_LLM_MODEL:-qwen2.5:3b}
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      BEDROCK_MODEL_ID: ${BEDROCK_MODEL_ID:-}
+    volumes: ["./data:/project/data:ro", "./build:/project/build", "./models:/project/models"]
+    depends_on:
+      etl: {condition: service_completed_successfully}
+  ollama:
+    image: ollama/ollama:0.5.7
+    profiles: ["llm"]
+    volumes: ["ollama-data:/root/.ollama"]
+    ports: ["127.0.0.1:11434:11434"]
+  spark:
+    image: apache/spark:3.5.3
+    profiles: ["spark"]
+    user: root
+    working_dir: /project
+    volumes: [".:/project"]
+    command: ["/opt/spark/bin/spark-submit", "--master", "local[2]", "jobs/spark_etl.py", "--input", "data/sample", "--output", "build/spark", "--metrics-json", "build/spark_validation.json"]
+volumes:
+  mysql-data:
+  mongo-data:
+  ollama-data:

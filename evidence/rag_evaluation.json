@@ -1,0 +1,55 @@
+{
+  "questions": [
+    {
+      "question": "What does driver_pay exclude?",
+      "expected_source": "hvfhs_dictionary.pdf",
+      "retrieved_sources": [
+        "hvfhs_dictionary.pdf"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "question": "What does wav_request_flag mean?",
+      "expected_source": "hvfhs_dictionary.pdf",
+      "retrieved_sources": [
+        "hvfhs_dictionary.pdf",
+        "hvfhs_dictionary.pdf",
+        "tlc_39e98152bef7575c.pdf"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "question": "What is the difference between request_datetime and pickup_datetime?",
+      "expected_source": "hvfhs_dictionary.pdf",
+      "retrieved_sources": [
+        "hvfhs_dictionary.pdf",
+        "trip_records.html",
+        "tlc_f5835b00becf6a0c.pdf"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "question": "When was the cbd_congestion_fee column introduced?",
+      "expected_source": "trip_records.html",
+      "retrieved_sources": [
+        "hvfhs_dictionary.pdf",
+        "trip_records.html",
+        "hvfhs_dictionary.pdf"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "question": "Where can I find the minimum driver pay policy?",
+      "expected_source": "driver_pay.html",
+      "retrieved_sources": [
+        "driver_pay.html",
+        "driver_pay.html",
+        "tlc_63bf8183ebce1bbf.pdf"
+      ],
+      "hit_at_3": true
+    }
+  ],
+  "hit_at_3": 1.0,
+  "scope": "5 manually selected source-retrieval checks; not answer correctness or generalization",
+  "current_rate_guard": "dated-source limitation"
+}

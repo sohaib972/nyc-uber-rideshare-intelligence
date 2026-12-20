@@ -1,0 +1,5 @@
+NAME                       IMAGE                  COMMAND                  SERVICE   CREATED          STATUS                      PORTS
+uber_nyc_project-app-1     uber_nyc_project-app   "python -m streamlit…"   app       17 minutes ago   Up 15 minutes               127.0.0.1:8501->8501/tcp
+uber_nyc_project-etl-1     uber_nyc_project-etl   "python scripts/boot…"   etl       17 minutes ago   Exited (0) 15 minutes ago   
+uber_nyc_project-mongo-1   mongo:8.0              "docker-entrypoint.s…"   mongo     17 minutes ago   Up 17 minutes (healthy)     127.0.0.1:27017->27017/tcp
+uber_nyc_project-mysql-1   mysql:8.0              "docker-entrypoint.s…"   mysql     17 minutes ago   Up 17 minutes (healthy)     127.0.0.1:3306->3306/tcp, 33060/tcp

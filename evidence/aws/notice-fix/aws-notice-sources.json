@@ -1,0 +1,75 @@
+{
+  "checked_utc": "2026-12-04T20:28:39.555928+00:00",
+  "records": [
+    {
+      "question": "What does Industry Notice 20-01 say?",
+      "requested_mode": "local",
+      "passed": true,
+      "seconds": 0.28,
+      "answer": "The indexed sources do not provide enough evidence to answer this question.",
+      "mode": "abstain",
+      "sources": []
+    },
+    {
+      "question": "What does Notice 99-99 say?",
+      "requested_mode": "local",
+      "passed": true,
+      "seconds": 0.04,
+      "answer": "The indexed sources do not provide enough evidence to answer this question.",
+      "mode": "abstain",
+      "sources": []
+    },
+    {
+      "question": "What does Industry Notice 20-04 say?",
+      "requested_mode": "extractive",
+      "passed": true,
+      "seconds": 0.45,
+      "answer": "Retrieved excerpts (no LLM generation):\n\n[1] Industry Notice #20-04 June 3, 2020 FOR IMMEDIATE RELEASE Aloysee Heredia Jarmoszuk Commissioner/Chair Allan J. Fromberg Rebecca Harshbarger Public Affairs frombera@tlc.nyc.gov harshbargerr@tlc.nyc.gov 212-676-1013 CURFEW UPDATE \u2013 June 3-8, 2020 Consistent with the Mayor\u2019s Emergency Executive Order No. 119, all For Hire Vehicle services are suspended from 8 PM to 12:30 AM daily between June 3 and June 8. FHV\u2019s may resume service beginning at 12:30 AM daily between June 4 and June 8, to assist essential workers coming and going to work or individuals seeking medical treatment/supplies in the overnight hours. Yellow and Green Taxis may operate throughout the 8 PM to 5 AM curfew period but must be transporting an essential worker or individuals seeking medical treatment/supplies. Passengers travelling between 8 PM and 5 AM June 3 and June 8 may be required to provide a valid reason for their travel to NYPD.",
+      "mode": "extractive",
+      "sources": [
+        {
+          "text": "Industry Notice #20-04 June 3, 2020 FOR IMMEDIATE RELEASE Aloysee Heredia Jarmoszuk Commissioner/Chair Allan J. Fromberg Rebecca Harshbarger Public Affairs frombera@tlc.nyc.gov harshbargerr@tlc.nyc.gov 212-676-1013 CURFEW UPDATE \u2013 June 3-8, 2020 Consistent with the Mayor\u2019s Emergency Executive Order No. 119, all For Hire Vehicle services are suspended from 8 PM to 12:30 AM daily between June 3 and June 8. FHV\u2019s may resume service beginning at 12:30 AM daily between June 4 and June 8, to assist essential workers coming and going to work or individuals seeking medical treatment/supplies in the overnight hours. Yellow and Green Taxis may operate throughout the 8 PM to 5 AM curfew period but must be transporting an essential worker or individuals seeking medical treatment/supplies. Passengers travelling between 8 PM and 5 AM June 3 and June 8 may be required to provide a valid reason for their travel to NYPD.",
+          "metadata": {
+            "publication_date": "2020-06-03",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry_notice_20_04_english.pdf",
+            "page": 1,
+            "title": "20 \u2013 04 Curfew Update \u2013 June 3-8, 2020 June 3 \u2013 Consistent with the Mayor\u2019s Emergency Executive Order No. 119, all For Hire Vehicle services are suspended from 8 PM to 12:30 AM daily between June 3 and June 8. Read Industry Notice 20-04",
+            "applicability": "Historical notice; current applicability not verified",
+            "snapshot": "2026-12-03",
+            "date_basis": "explicit notice header",
+            "document_type": "historical_notice",
+            "file": "tlc_c8b25dae525201a5.pdf"
+          },
+          "distance": 0.7256635427474976,
+          "citation": "[1]"
+        }
+      ]
+    },
+    {
+      "question": "What does Industry Notice 20-04 say?",
+      "requested_mode": "local",
+      "passed": true,
+      "seconds": 84.41,
+      "answer": "[1] Industry Notice #20-04 June 3, 2020 FOR IMMEDIATE RELEASE Aloysee Heredia Jarmoszuk Commissioner/Chair Allan J. Fromberg Rebecca Harshbarger Public Affairs frombera@tlc.nyc.gov harshbargerr@tlc.nyc.gov 212-676-1013 CURFEW UPDATE \u2013 June 3-8, 2020 Consistent with the Mayor\u2019s Emergency Executive Order No. 119, all For Hire Vehicle services are suspended from 8 PM to 12:30 AM daily between June 3 and June 8. FHV\u2019s may resume service beginning at 12:30 AM daily between June 4 and June 8, to assist essential workers coming and going to work or individuals seeking medical treatment/supplies in the overnight hours. Yellow and Green Taxis may operate throughout the 8 PM to 5 AM curfew period but must be transporting an essential worker or individuals seeking medical treatment/supplies. Passengers travelling between 8 PM and 5 AM June 3 and June 8 may be required to provide a valid reason for their travel to NYPD.",
+      "mode": "extractive fallback",
+      "sources": [
+        {
+          "text": "Industry Notice #20-04 June 3, 2020 FOR IMMEDIATE RELEASE Aloysee Heredia Jarmoszuk Commissioner/Chair Allan J. Fromberg Rebecca Harshbarger Public Affairs frombera@tlc.nyc.gov harshbargerr@tlc.nyc.gov 212-676-1013 CURFEW UPDATE \u2013 June 3-8, 2020 Consistent with the Mayor\u2019s Emergency Executive Order No. 119, all For Hire Vehicle services are suspended from 8 PM to 12:30 AM daily between June 3 and June 8. FHV\u2019s may resume service beginning at 12:30 AM daily between June 4 and June 8, to assist essential workers coming and going to work or individuals seeking medical treatment/supplies in the overnight hours. Yellow and Green Taxis may operate throughout the 8 PM to 5 AM curfew period but must be transporting an essential worker or individuals seeking medical treatment/supplies. Passengers travelling between 8 PM and 5 AM June 3 and June 8 may be required to provide a valid reason for their travel to NYPD.",
+          "metadata": {
+            "document_type": "historical_notice",
+            "publication_date": "2020-06-03",
+            "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/industry_notice_20_04_english.pdf",
+            "file": "tlc_c8b25dae525201a5.pdf",
+            "snapshot": "2026-12-03",
+            "date_basis": "explicit notice header",
+            "applicability": "Historical notice; current applicability not verified",
+            "page": 1,
+            "title": "20 \u2013 04 Curfew Update \u2013 June 3-8, 2020 June 3 \u2013 Consistent with the Mayor\u2019s Emergency Executive Order No. 119, all For Hire Vehicle services are suspended from 8 PM to 12:30 AM daily between June 3 and June 8. Read Industry Notice 20-04"
+          },
+          "distance": 0.7256635427474976,
+          "citation": "[1]"
+        }
+      ]
+    }
+  ]
+}

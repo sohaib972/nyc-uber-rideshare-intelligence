@@ -1,0 +1,29 @@
+{
+  "environment": "Local Windows verification; not the AWS deployment",
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M via llama.cpp",
+  "question": "What does wav_request_flag mean?",
+  "raw_model_answer": [
+    "wav_request_flag indicates whether the passenger requested a wheelchair-accessible vehicle (WAV). [1]"
+  ],
+  "answer": "wav_request_flag indicates whether the passenger requested a wheelchair-accessible vehicle (WAV). [1]",
+  "mode": "local",
+  "sources": [
+    {
+      "text": "the Metropolitan Transportation Authority (MTA)? (Y/N) wav_request_flag Did the passenger request a wheelchair-accessible vehicle (WAV)? (Y/N) wav_match_flag Did the trip occur in a wheelchair-accessible vehicle (WAV)? (Y/N) cbd_congestion_fee Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025.",
+      "metadata": {
+        "title": "TLC HVFHS data dictionary",
+        "publication_date": "2025-03-18",
+        "date_basis": "source metadata",
+        "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+        "document_type": "data_dictionary",
+        "page": 1,
+        "snapshot": "2026-12-02",
+        "applicability": "Reference snapshot; current applicability not verified",
+        "file": "hvfhs_dictionary.pdf"
+      },
+      "distance": 0.5493979454040527,
+      "ranking_score": 0.09939794540405272,
+      "citation": "[1]"
+    }
+  ]
+}

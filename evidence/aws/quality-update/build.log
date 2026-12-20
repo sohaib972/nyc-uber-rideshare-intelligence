@@ -1,0 +1,84 @@
+#0 building with "default" instance using docker driver
+
+#1 [etl internal] load build definition from Dockerfile
+#1 transferring dockerfile: 338B done
+#1 DONE 0.0s
+
+#2 [etl internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.3s
+
+#3 [etl internal] load .dockerignore
+#3 transferring context: 164B done
+#3 DONE 0.0s
+
+#4 [etl 1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 DONE 0.0s
+
+#5 [etl internal] load build context
+#5 transferring context: 123.12MB 2.4s done
+#5 DONE 2.4s
+
+#6 [etl 2/5] WORKDIR /project
+#6 CACHED
+
+#7 [etl 3/5] COPY requirements.txt .
+#7 CACHED
+
+#8 [etl 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [etl 5/5] COPY . .
+#9 DONE 4.7s
+
+#10 [etl] exporting to image
+#10 exporting layers
+#10 exporting layers 1.9s done
+#10 writing image sha256:ed60dee5e02aa39b0699b485346458cea4414ac1844c852bd9aa2bf76da2e768 done
+#10 naming to docker.io/library/uber_nyc_project-etl done
+#10 DONE 1.9s
+
+#11 [etl] resolving provenance for metadata file
+#11 DONE 0.0s
+
+#12 [app internal] load build definition from Dockerfile
+#12 transferring dockerfile: 338B done
+#12 DONE 0.0s
+
+#2 [app internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.4s
+
+#13 [app internal] load .dockerignore
+#13 transferring context:
+#13 transferring context: 164B done
+#13 DONE 0.0s
+
+#4 [app 1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 DONE 0.0s
+
+#14 [app internal] load build context
+#14 transferring context: 45.96kB 0.0s done
+#14 DONE 0.0s
+
+#6 [app 2/5] WORKDIR /project
+#6 CACHED
+
+#15 [app 3/5] COPY requirements.txt .
+#15 CACHED
+
+#16 [app 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#16 CACHED
+
+#17 [app 5/5] COPY . .
+#17 DONE 2.2s
+
+#18 [app] exporting to image
+#18 exporting layers 1.9s done
+#18 writing image sha256:5827f160eac59a2122d4129eda0cdc697302a5e6a68eaad06fde7063a87019a9 done
+#18 naming to docker.io/library/uber_nyc_project-app
+#18 naming to docker.io/library/uber_nyc_project-app done
+#18 DONE 1.9s
+
+#19 [app] resolving provenance for metadata file
+#19 DONE 0.0s
+ app  Built
+ etl  Built

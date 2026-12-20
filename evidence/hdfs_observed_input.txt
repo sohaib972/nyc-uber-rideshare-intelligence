@@ -1,0 +1,5 @@
+HDFS input listing observed in AWS CloudShell, 2026-12-04 05:18 UTC.
+Cluster: isolated HDFS demonstration in us-east-1.
+
+12268182 bytes  hdfs:///tmp/uber-nyc-sample-20261204k/raw/fhvhv_tripdata_2024-12.parquet
+11942260 bytes  hdfs:///tmp/uber-nyc-sample-20261204k/raw/fhvhv_tripdata_2025-01.parquet

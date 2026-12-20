@@ -1,0 +1,139 @@
+{
+  "method": "Offline replay of recorded raw model answers with their recorded sources through src.grounding.check_answer. Earlier word-for-word check: 0 of 18 accepted.",
+  "accepted": 14,
+  "questions": 18,
+  "rejected_ids": [
+    "E02",
+    "E05",
+    "E06",
+    "E10"
+  ],
+  "results": [
+    {
+      "id": "E01",
+      "question": "Which event is timestamped by request_datetime?",
+      "raw_model_answer": "The event timestamped by request_datetime is the passenger's request to be picked up. [1]",
+      "accepted": true,
+      "answer_after_check": "The event timestamped by request_datetime is the passenger's request to be picked up. [1]"
+    },
+    {
+      "id": "E02",
+      "question": "For which vehicles is on_scene_datetime recorded, and what event does it describe?",
+      "raw_model_answer": "on_scene_datetime is recorded for Uber, Lyft, and Via. It describes the date and time when the driver arrived at the pick-up location. [1]",
+      "accepted": false,
+      "answer_after_check": null
+    },
+    {
+      "id": "E03",
+      "question": "In the trip dictionary, what does originating_base_num identify?",
+      "raw_model_answer": "originating_base_num identifies the base number of the base that received the original trip request. [1]",
+      "accepted": true,
+      "answer_after_check": "originating_base_num identifies the base number of the base that received the original trip request. [1]"
+    },
+    {
+      "id": "E04",
+      "question": "What unit is used for trip_time?",
+      "raw_model_answer": "The trip_time is measured in seconds. [1]",
+      "accepted": true,
+      "answer_after_check": "The trip_time is measured in seconds. [1]"
+    },
+    {
+      "id": "E05",
+      "question": "Does trip_miles describe the passenger trip or a driver's whole shift?",
+      "raw_model_answer": "The trip_miles field describes the total miles traveled by the passenger during the trip. It does not necessarily represent the entire shift of the driver. [1]",
+      "accepted": false,
+      "answer_after_check": null
+    },
+    {
+      "id": "E06",
+      "question": "Which charges have not yet been added to base_passenger_fare?",
+      "raw_model_answer": "The charges that have not yet been added to base_passenger_fare are tolls, bcf, sales_tax, and congestion_surcharge. [1]",
+      "accepted": false,
+      "answer_after_check": null
+    },
+    {
+      "id": "E07",
+      "question": "In the TLC dictionary, whose payments are recorded as tips?",
+      "raw_model_answer": "The tips are recorded as the amount of tips received from passenger.",
+      "accepted": true,
+      "answer_after_check": "The tips are recorded as the amount of tips received from passenger. [3]"
+    },
+    {
+      "id": "E08",
+      "question": "What does the bcf amount represent in a trip record?",
+      "raw_model_answer": "The bcf amount represents the total amount collected in trip for the Black Car Fund.",
+      "accepted": true,
+      "answer_after_check": "The bcf amount represents the total amount collected in trip for the Black Car Fund. [2]"
+    },
+    {
+      "id": "E09",
+      "question": "Which tax is measured by sales_tax?",
+      "raw_model_answer": "The sales_tax is measured by the TLC HVFHS data dictionary (2025-03-18) as the total amount collected in trip for NYS sales tax. [1]",
+      "accepted": true,
+      "answer_after_check": "The sales_tax is measured by the TLC HVFHS data dictionary (2025-03-18) as the total amount collected in trip for NYS sales tax. [1]"
+    },
+    {
+      "id": "E10",
+      "question": "Can shared_request_flag be Y even if no match occurred? Explain the definition.",
+      "raw_model_answer": "The shared_request_flag can be Y even if no match occurred. This flag indicates whether the passenger agreed to a shared/pooled ride, regardless of whether they were matched. The definition provided in the data dictionary states that this flag is set to Y if the passenger agreed to a shared/pooled ride, even if they were not matched. [1]",
+      "accepted": false,
+      "answer_after_check": null
+    },
+    {
+      "id": "E11",
+      "question": "What distinguishes shared_match_flag from an agreement to pool?",
+      "raw_model_answer": "The shared_match_flag indicates whether the passenger shared the vehicle with another passenger who booked separately at any point during the trip, while the shared_request_flag indicates whether the passenger agreed to a shared/pooled ride regardless of whether they were matched. [1]",
+      "accepted": true,
+      "answer_after_check": "The shared_match_flag indicates whether the passenger shared the vehicle with another passenger who booked separately at any point during the trip, while the shared_request_flag indicates whether the passenger agreed to a shared/pooled ride regardless of whether they were matched. [1]"
+    },
+    {
+      "id": "E12",
+      "question": "Which agency is referenced by access_a_ride_flag?",
+      "raw_model_answer": "The agency referenced by access_a_ride_flag is the Metropolitan Transportation Authority (MTA). [1]",
+      "accepted": true,
+      "answer_after_check": "The agency referenced by access_a_ride_flag is the Metropolitan Transportation Authority (MTA). [1]"
+    },
+    {
+      "id": "E13",
+      "question": "In what file format does TLC publish the large trip datasets?",
+      "raw_model_answer": "TLC publishes the large trip datasets in the PARQUET format.",
+      "accepted": true,
+      "answer_after_check": "TLC publishes the large trip datasets in the PARQUET format. [1]"
+    },
+    {
+      "id": "E14",
+      "question": "Since which year have high-volume FHV trips been published as a separate dataset?",
+      "raw_model_answer": "Since 2019 high volume trip records (HVFHV) have been reported in a separate (and more detailed) dataset.",
+      "accepted": true,
+      "answer_after_check": "Since 2019 high volume trip records (HVFHV) have been reported in a separate (and more detailed) dataset. [1]"
+    },
+    {
+      "id": "E15",
+      "question": "What three components form the driver pay standard described on the TLC Driver Pay page?",
+      "raw_model_answer": "The time component of the formula ensures drivers are compensated for all time spent on the road. The distance component ensures all major expenses borne by drivers are covered. The utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool.",
+      "accepted": true,
+      "answer_after_check": "The time component of the formula ensures drivers are compensated for all time spent on the road. [3] The distance component ensures all major expenses borne by drivers are covered. [3] The utilization component represents the share of time drivers spend with passengers and incentivizes companies to more efficiently utilize their driver pool. [1]"
+    },
+    {
+      "id": "E16",
+      "question": "According to the TLC Driver Pay page, do these rules set the passenger fare?",
+      "raw_model_answer": "No, the rules do not set the passenger fare. [2]",
+      "accepted": true,
+      "answer_after_check": "No, the rules do not set the passenger fare. [2]"
+    },
+    {
+      "id": "E17",
+      "question": "What increase and start date were announced in Industry Notice 26-03? Treat this as a historical notice.",
+      "raw_model_answer": "Industry Notice 26-03 announced a 3.36% increase in minimum high-volume for-hire driver pay rates beginning March 1, 2026.",
+      "accepted": true,
+      "answer_after_check": "Industry Notice 26-03 announced a 3.36% increase in minimum high-volume for-hire driver pay rates beginning March 1, 2026. [1]"
+    },
+    {
+      "id": "E18",
+      "question": "What requirement for taxi and FHV drivers did Industry Notice 17-10 announce?",
+      "raw_model_answer": "Industry Notice 17-10 announced that as of November 1, 2017, New York State now requires all drivers of taxicabs and for-hire vehicles (FHVs) to wear a seatbelt while driving.",
+      "accepted": true,
+      "answer_after_check": "Industry Notice 17-10 announced that as of November 1, 2017, New York State now requires all drivers of taxicabs and for-hire vehicles (FHVs) to wear a seatbelt while driving. [1]"
+    }
+  ]
+}

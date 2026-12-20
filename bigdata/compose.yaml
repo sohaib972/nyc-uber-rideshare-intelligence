@@ -1,0 +1,70 @@
+name: uber-bigdata
+services:
+  namenode:
+    image: apache/hadoop:3.4.2
+    hostname: namenode
+    user: "0:0"
+    mem_limit: 768m
+    environment:
+      HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
+      HADOOP_HEAPSIZE_MAX: "384"
+      HADOOP_USER_NAME: root
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        set -e
+        if [ ! -f /hadoop/name/current/VERSION ]; then
+          hdfs namenode -format -nonInteractive
+        fi
+        exec hdfs namenode
+    volumes:
+      - ./conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - namenode-data:/hadoop/name
+      - ../data:/project/data:ro
+      - ../build/bigdata:/project/build/bigdata
+    ports: ["127.0.0.1:9870:9870"]
+    healthcheck:
+      test: ["CMD", "hdfs", "dfs", "-ls", "/"]
+      interval: 10s
+      timeout: 8s
+      retries: 12
+      start_period: 15s
+
+  datanode:
+    image: apache/hadoop:3.4.2
+    hostname: datanode
+    user: "0:0"
+    mem_limit: 768m
+    environment:
+      HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
+      HADOOP_HEAPSIZE_MAX: "384"
+      HADOOP_USER_NAME: root
+    entrypoint: ["/opt/hadoop/bin/hdfs"]
+    command: ["datanode"]
+    volumes:
+      - ./conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - datanode-data:/hadoop/data
+    depends_on:
+      namenode: {condition: service_healthy}
+
+  spark-job:
+    image: apache/spark:3.5.3
+    profiles: ["jobs"]
+    user: "0:0"
+    mem_limit: 4g
+    working_dir: /project
+    environment:
+      HADOOP_CONF_DIR: /etc/hadoop
+      HADOOP_USER_NAME: root
+      SPARK_LOCAL_DIRS: /project/build/bigdata/spark-tmp
+    entrypoint: ["/opt/spark/bin/spark-submit"]
+    command: ["--version"]
+    volumes:
+      - ./conf:/etc/hadoop:ro
+      - ../:/project
+
+volumes:
+  namenode-data:
+  datanode-data:

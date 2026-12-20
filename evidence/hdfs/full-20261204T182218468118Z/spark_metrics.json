@@ -1,0 +1,17 @@
+{
+  "input": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw",
+  "output": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/output",
+  "input_rows": 41474517,
+  "engine": "3.5.3",
+  "quality": {
+    "accepted": 41468602,
+    "invalid_distance": 141,
+    "invalid_money": 5720,
+    "invalid_duration": 54
+  },
+  "aggregate_trips": 41468602,
+  "driver_pay_sum": 834138603.9900007,
+  "valid_wait_rows": 41017574,
+  "seconds": 819.93,
+  "written": false
+}

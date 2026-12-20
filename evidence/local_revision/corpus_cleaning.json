@@ -1,0 +1,514 @@
+{
+  "cleaning_version": 1,
+  "documents": 62,
+  "chunks": 150,
+  "types": {
+    "data_dictionary": 1,
+    "reference_page": 2,
+    "historical_notice": 59
+  },
+  "decisions": [
+    {
+      "file": "hvfhs_dictionary.pdf",
+      "decision": "indexed",
+      "chunks": 4,
+      "document_type": "data_dictionary",
+      "publication_date": "2025-03-18",
+      "source_sha256": "5458c35b4cb989c69f1211fa9bfe7462d6ba157569de4aa0480e764b2037c41a"
+    },
+    {
+      "file": "driver_pay.html",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "reference_page",
+      "publication_date": "undated; snapshot 2026-12-02",
+      "source_sha256": "de73a4081b68425a2c349ea94b60d212853717314f522a9f1869f777e36e570a"
+    },
+    {
+      "file": "trip_records.html",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "reference_page",
+      "publication_date": "undated; snapshot 2026-12-02",
+      "source_sha256": "f162e45873ee714d88d8fa896045f781b576ea2ee2f3c8afeba01eebcc2ada98"
+    },
+    {
+      "file": "tlc_fac75bca6a1d2ccc.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2026-02-24",
+      "source_sha256": "1a7aa304facf9abf422cb2b1cc71a80ce1ce03abd93e043f715422be8a07c933"
+    },
+    {
+      "file": "tlc_0dec35a5ad3f8a7f.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2026-02-02",
+      "source_sha256": "2370aaa22b3f41362657114d3c5b48821d8a366c4aa4d53763fb93b09e396363"
+    },
+    {
+      "file": "tlc_42e805f7f8813be6.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2025-07-01",
+      "source_sha256": "a91a46ba896b4ed6626809d4f994f274ed2f616c40c9ffdf9e991166ce74f344"
+    },
+    {
+      "file": "tlc_3fe12259c54d0e02.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2025-06-12",
+      "source_sha256": "ad9e0bcd852eaf80bf12e71120749cdab5012a75253b351eb95d21e79b22f29b"
+    },
+    {
+      "file": "tlc_3b737ea8db13d92f.pdf",
+      "decision": "indexed",
+      "chunks": 4,
+      "document_type": "historical_notice",
+      "publication_date": "2024-12-05",
+      "source_sha256": "01be54be0623ce96c06e8b9e657d5230bcab8ba3e8fb81eca5e353958483c613"
+    },
+    {
+      "file": "tlc_a56ca3b8cbfcb1c7.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2024-10-16",
+      "source_sha256": "29fed62e801869f9de873b89262494f9c474959c4c20aa42c750055fc60aa1ed"
+    },
+    {
+      "file": "tlc_0a9ec4701d156c5f.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2024-09-05",
+      "source_sha256": "c48cf4374b8500a8496833192438c3370a7c439d6116f0fb852de75054f02a9c"
+    },
+    {
+      "file": "tlc_3df7a90a5d2b67e7.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2024-07-19",
+      "source_sha256": "80383524aeb9822c01b051252b5ca717fd5b563ee005cf170e25e5fc830d8232"
+    },
+    {
+      "file": "tlc_d819a6cf36a618de.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2024-05-21",
+      "source_sha256": "64b679fee537d14d58b56d4c2a60252d32559172576fccdc7412741d3ed9f65e"
+    },
+    {
+      "file": "tlc_97af6384848b73ec.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2024-02-14",
+      "source_sha256": "e4be3df68f6d0f27f809fadd15c5b8b14d3a3bae3d3dd65e1287fcc40f08e07f"
+    },
+    {
+      "file": "tlc_9d3f8bc83c83279a.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2024-01-18",
+      "source_sha256": "dab52c492aa0b767d464e30b0bd391542436bd2bb3170e1efe9c0966568ea6d6"
+    },
+    {
+      "file": "tlc_9748bb6566f585fe.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2023-12-05",
+      "source_sha256": "bf041efd34cb3b9274489610044869e159b5a410221c484331c490f604de1da8"
+    },
+    {
+      "file": "tlc_550d6c9fe67e5b68.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2023-11-08",
+      "source_sha256": "b6b4a504f2814228016c75701d6fcb55df0248a0ecaf1a899b1bfe7554d205df"
+    },
+    {
+      "file": "tlc_e6050db460fa2d40.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2023-10-27",
+      "source_sha256": "843b539a6a9efedff83f339b7619a2a531a44907990ddf684bef037491979072"
+    },
+    {
+      "file": "tlc_cd54fb793b3d6441.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2023-10-19",
+      "source_sha256": "a77c7a8ffe5a54743a4af45a49e1245b06237def0c49aabf9a27ccf18f7658e6"
+    },
+    {
+      "file": "tlc_24a53b078dcfb802.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2023-03-16",
+      "source_sha256": "61da4566153e8e85631c38674308d9284a86a4a51ccdbed0ac5145fcd25c5f1a"
+    },
+    {
+      "file": "tlc_ef0fae214a8597e5.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2023-03-01",
+      "source_sha256": "5ff4ba51f8d7fc82a881d0382379559ac47a4c75c518ba7075ec7a5cbe35db02"
+    },
+    {
+      "file": "tlc_bd09f57031ebf1f4.pdf",
+      "decision": "indexed",
+      "chunks": 1,
+      "document_type": "historical_notice",
+      "publication_date": "2023-01-19",
+      "source_sha256": "a09af4d1ced50f9ea3015849f94641f9cf80c1f122c9d46282b72a335ab49380"
+    },
+    {
+      "file": "tlc_16a17ba1105c3bb9.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2023-01-03",
+      "source_sha256": "63aa5ee970617beee4493b5bf7a709a3201bf129f61a3771c9543538be93d972"
+    },
+    {
+      "file": "tlc_931cdcd20d9a97c9.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2022-12-14",
+      "source_sha256": "05a15cdbf6724325fa294253786cb143ea882cd67a45f8eac07872059dd56e72"
+    },
+    {
+      "file": "tlc_ada3d950e47923d3.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2022-12-02",
+      "source_sha256": "b771c9bf8cdee5c89e58c533d19503827fa12bc7b89559c34105cb64b44be5ac"
+    },
+    {
+      "file": "tlc_e6e1c13841563d73.pdf",
+      "decision": "indexed",
+      "chunks": 5,
+      "document_type": "historical_notice",
+      "publication_date": "2022-11-30",
+      "source_sha256": "310b3e3bcbe1b895b3d53f9e5aae0d6b94f9e178eb35e560478d14e883fc69bc"
+    },
+    {
+      "file": "tlc_933a10981648f6f9.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2022-11-01",
+      "source_sha256": "bb3190a6890335b516b536db5f68c11d343dc7a10a4efd32e972cfb882883a60"
+    },
+    {
+      "file": "tlc_6e763074bcd08ec2.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "unresolved; consult original",
+      "source_sha256": "cd4071a92f9f50e849f74685bfaa8f1fda546db97d55194a4f8e6b3f89974d5a"
+    },
+    {
+      "file": "tlc_434c1fb752b9fee4.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2020-11-04",
+      "source_sha256": "e562a81edaddf2204d821bb6e274f2c5839bc7bbc1a3d3069b45291ec664fc9f"
+    },
+    {
+      "file": "tlc_04ec5ffbb0d383cf.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2020-08-28",
+      "source_sha256": "5efa37ad37dc34db6e2d86f86ac2ddde5f7280b92ebae615fdfba753d94bda0d"
+    },
+    {
+      "file": "tlc_0cea2f5a96345d66.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2020-07-24",
+      "source_sha256": "d17f49e692cac89f1d491a8c47771e6468b869ccc6fa53047c573e764ba8e46d"
+    },
+    {
+      "file": "tlc_11fd6c5104e57ee5.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2020-06-12",
+      "source_sha256": "70967922ea88b04721dc90c536ae8682020214810efe20df87c84d053e58b0c3"
+    },
+    {
+      "file": "tlc_3634323b5fb646b7.pdf",
+      "decision": "indexed",
+      "chunks": 1,
+      "document_type": "historical_notice",
+      "publication_date": "2020-06-12",
+      "source_sha256": "48cdce1cb4549b96b6b1547b6d3bfb20c1f68f5997eaa2a9d72eeb523bd8aad7"
+    },
+    {
+      "file": "tlc_c8b25dae525201a5.pdf",
+      "decision": "indexed",
+      "chunks": 1,
+      "document_type": "historical_notice",
+      "publication_date": "2020-06-03",
+      "source_sha256": "3f0b4050388ef40057be7365d11ef06bd0df56706bbdd4e16046d84cdba5027d"
+    },
+    {
+      "file": "tlc_dc2df3f303b1cbbc.pdf",
+      "decision": "indexed",
+      "chunks": 1,
+      "document_type": "historical_notice",
+      "publication_date": "2020-06-02",
+      "source_sha256": "e67d485924dce7b48bf84f5ce2a83866fb2840219466d66cba31ce5f06056b2e"
+    },
+    {
+      "file": "tlc_a8bb2ecea142462c.pdf",
+      "decision": "indexed",
+      "chunks": 1,
+      "document_type": "historical_notice",
+      "publication_date": "unresolved; consult original",
+      "source_sha256": "3e387fa8baf36ce70c4714fcc95875d973ff503b00ab617d19deb5af2964b7c7"
+    },
+    {
+      "file": "tlc_0fc74d01f8449f49.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2019-01-14",
+      "source_sha256": "0247cb45767eff58c1a1421b72ad5f3d5117bb5627b79869c783239d23807f7f"
+    },
+    {
+      "file": "tlc_63bf8183ebce1bbf.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2019-01-11",
+      "source_sha256": "9c0daf5b0832d3c941e2e912c9555b641c4d17dd30a31852ef5f6e53b75f1dac"
+    },
+    {
+      "file": "tlc_074901e0a2c2e78f.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2019-01-10",
+      "source_sha256": "e276378e51c4dd443756571906e8051762b939f4186246e6e5a4e21a0d1c2a01"
+    },
+    {
+      "file": "tlc_96ebe906b3eea8e5.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2018-10-24",
+      "source_sha256": "9fa04c3f95c39d39afeb113001ed1bfe824c067ac4777183e941921c72196dc3"
+    },
+    {
+      "file": "tlc_fe2706cb7eb422b1.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2018-10-10",
+      "source_sha256": "46edb49327edc2be9534ce4d127e8342830c6dacc2dba71d1110f099b28aa1e0"
+    },
+    {
+      "file": "tlc_8634f43c4b5fa2ca.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2018-08-30",
+      "source_sha256": "40cac0ff7993102a4eb623e47f47dccdc0610fa4fcc5c1540f41c06b521ce8bb"
+    },
+    {
+      "file": "tlc_39e98152bef7575c.pdf",
+      "decision": "indexed",
+      "chunks": 4,
+      "document_type": "historical_notice",
+      "publication_date": "2018-08-14",
+      "source_sha256": "f1ec40050a5324a7cd909be9f3d74c63eccf8f5c354bc3a31d75e511e71af5c6"
+    },
+    {
+      "file": "tlc_e5a04b03318c9016.pdf",
+      "decision": "indexed",
+      "chunks": 4,
+      "document_type": "historical_notice",
+      "publication_date": "2018-08-08",
+      "source_sha256": "398f23d9fb5c7b7447b45a8369d3611fbf63cb716e6794977e1077c4d6b176d0"
+    },
+    {
+      "file": "tlc_99f8b6898b3453c6.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2018-07-31",
+      "source_sha256": "1df2ee9a74a43853cea0363d378b755b59f24cd01074ac74050f7100a14d71c7"
+    },
+    {
+      "file": "tlc_55e29a9efd2a6e2b.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2018-05-11",
+      "source_sha256": "c7a6212114e67018351595f49985718d8d5a5bccab63569034a07d4c53f4948a"
+    },
+    {
+      "file": "tlc_d37875227d26f588.pdf",
+      "decision": "indexed",
+      "chunks": 1,
+      "document_type": "historical_notice",
+      "publication_date": "2018-01-04",
+      "source_sha256": "caabb839191d926eaa5301b88fb3e383569c65b467005b0e695991da7797d144"
+    },
+    {
+      "file": "tlc_eda23bdf45c416fb.pdf",
+      "decision": "indexed",
+      "chunks": 1,
+      "document_type": "historical_notice",
+      "publication_date": "2017-11-01",
+      "source_sha256": "201bfea1646952ed069c19488cafe6b8493e0331becd8be77ab049b7a9274249"
+    },
+    {
+      "file": "tlc_cdf175a3187a8a57.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2017-04-03",
+      "source_sha256": "f926da8d9edfc56abaeea2fa5744c6dfc762430484eca5281ead635b59f155ac"
+    },
+    {
+      "file": "tlc_f5835b00becf6a0c.pdf",
+      "decision": "indexed",
+      "chunks": 5,
+      "document_type": "historical_notice",
+      "publication_date": "2017-01-19",
+      "source_sha256": "6fae9af75c507e02ee3607d62e0faa8be9d2c01e935f99006254793d1df587ea"
+    },
+    {
+      "file": "tlc_b2f26e3e61833d42.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2017-01-06",
+      "source_sha256": "c31f28c7e23b213b69390f3fe9a74b05a586236e5b71826583f763be13348a21"
+    },
+    {
+      "file": "tlc_22d141c92e84010a.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2016-10-14",
+      "source_sha256": "4133bde273606e64e32a02b120c264e82f7f9786426ecdac7cff9e8fabc56fea"
+    },
+    {
+      "file": "tlc_0e1181375d8ac67d.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2016-09-26",
+      "source_sha256": "bc4c77e26ced8b40828785375869649d3922fd802c3311c00f3a0a5fb90e39cd"
+    },
+    {
+      "file": "tlc_623828c8a9cc9ba3.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2016-09-22",
+      "source_sha256": "8b6dfb32c93ca284d3cd6a2a8d322eb2246afc68373bffd45e3672b017194f46"
+    },
+    {
+      "file": "tlc_fa056a4d6904b232.pdf",
+      "decision": "indexed",
+      "chunks": 3,
+      "document_type": "historical_notice",
+      "publication_date": "2016-07-20",
+      "source_sha256": "92c219b5d1867bb6996a2c95d68b04fa9a7ae5847bb66fa3d2e7c32b7803b3d3"
+    },
+    {
+      "file": "tlc_c8b2bac6ce795ce2.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2016-05-10",
+      "source_sha256": "0bafae24ea5cbd7f21e3849a8282a3ab56624449312055710dfab843e64b3a8b"
+    },
+    {
+      "file": "tlc_5427a1938fae615a.pdf",
+      "decision": "indexed",
+      "chunks": 5,
+      "document_type": "historical_notice",
+      "publication_date": "2016-03-09",
+      "source_sha256": "00a1ce9b0364d9eff186a7b439a2b8e78986905008a638bbcc71876883f8decd"
+    },
+    {
+      "file": "tlc_be83c7bb001c9fd3.pdf",
+      "decision": "indexed",
+      "chunks": 5,
+      "document_type": "historical_notice",
+      "publication_date": "2016-02-10",
+      "source_sha256": "eea6fa67ac0fca71424faffe8ba57ff909746add48e2f09fd226a71e29cf7f6e"
+    },
+    {
+      "file": "tlc_c99ce3819f991d76.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2016-01-29",
+      "source_sha256": "52ec8215b1f23db89436f6b3cbf7e43c66f22a9f09ef491304a173002464f905"
+    },
+    {
+      "file": "tlc_16cef5600fde276b.pdf",
+      "decision": "indexed",
+      "chunks": 4,
+      "document_type": "historical_notice",
+      "publication_date": "2015-11-30",
+      "source_sha256": "94a3c7fba92c2018c4c88ec656ba249c6f23e3ef80dee22a3e244b0cd66ed280"
+    },
+    {
+      "file": "tlc_e25b8044358a5eea.pdf",
+      "decision": "excluded_from_index",
+      "reason": "Interleaved PDF extraction; requires OCR/manual recovery."
+    },
+    {
+      "file": "tlc_335330446e878fef.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2015-11-25",
+      "source_sha256": "408bed33563586988cfb48d382e68b51378458b088a72bbd7bf204fed13f927c"
+    },
+    {
+      "file": "tlc_8b9a158364aa15de.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2015-11-19",
+      "source_sha256": "d7485ee03d4dd6f4615a1665b25dde4e3ec696a821b7872fc4fab33070523012"
+    },
+    {
+      "file": "tlc_e44034427aaa7ae0.pdf",
+      "decision": "indexed",
+      "chunks": 2,
+      "document_type": "historical_notice",
+      "publication_date": "2015-10-22",
+      "source_sha256": "a6b3073fa4af2009641c00f6e62390963baf8250efaa582f2b577441d1f962ab"
+    }
+  ],
+  "method": "Article DOM boundaries, navigation removal, exact duplicate suppression, notice letterhead removal; raw sources unchanged."
+}

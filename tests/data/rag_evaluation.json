@@ -1,0 +1,25 @@
+{
+  "protocol": "Twenty project-authored questions fixed before the corpus cleanup. This is a development evaluation, not an independent external benchmark. Expected facts are taken from the bundled original sources. Do not tune on the evaluation results and then label the same set held-out.",
+  "cases": [
+    {"id":"E01","question":"Which event is timestamped by request_datetime?","source":"hvfhs_dictionary.pdf","facts":["passenger requested"],"expected":"The time the passenger requested pickup."},
+    {"id":"E02","question":"For which vehicles is on_scene_datetime recorded, and what event does it describe?","source":"hvfhs_dictionary.pdf","facts":["driver arrived","accessible"],"expected":"Driver arrival at pickup; accessible vehicles only."},
+    {"id":"E03","question":"In the trip dictionary, what does originating_base_num identify?","source":"hvfhs_dictionary.pdf","facts":["original trip request"],"expected":"The base that received the original request."},
+    {"id":"E04","question":"What unit is used for trip_time?","source":"hvfhs_dictionary.pdf","facts":["seconds"],"expected":"Seconds of passenger-trip time."},
+    {"id":"E05","question":"Does trip_miles describe the passenger trip or a driver's whole shift?","source":"hvfhs_dictionary.pdf","facts":["passenger trip"],"expected":"Passenger-trip miles, not full-shift distance."},
+    {"id":"E06","question":"Which charges have not yet been added to base_passenger_fare?","source":"hvfhs_dictionary.pdf","facts":["before","tolls","tips","taxes","fees"],"expected":"Base fare before tolls, tips, taxes and fees."},
+    {"id":"E07","question":"In the TLC dictionary, whose payments are recorded as tips?","source":"hvfhs_dictionary.pdf","facts":["tips","passenger"],"expected":"Tips received from the passenger."},
+    {"id":"E08","question":"What does the bcf amount represent in a trip record?","source":"hvfhs_dictionary.pdf","facts":["black car fund"],"expected":"Amount collected for the Black Car Fund."},
+    {"id":"E09","question":"Which tax is measured by sales_tax?","source":"hvfhs_dictionary.pdf","facts":["nys sales tax"],"expected":"New York State sales tax collected on the trip."},
+    {"id":"E10","question":"Can shared_request_flag be Y even if no match occurred? Explain the definition.","source":"hvfhs_dictionary.pdf","facts":["regardless","matched"],"expected":"Yes; agreement to a shared ride is recorded regardless of matching."},
+    {"id":"E11","question":"What distinguishes shared_match_flag from an agreement to pool?","source":"hvfhs_dictionary.pdf","facts":["share the vehicle","booked separately"],"expected":"Actual sharing with a separately booking passenger at some point in the trip."},
+    {"id":"E12","question":"Which agency is referenced by access_a_ride_flag?","source":"hvfhs_dictionary.pdf","facts":["metropolitan transportation authority"],"expected":"The Metropolitan Transportation Authority (MTA)."},
+    {"id":"E13","question":"In what file format does TLC publish the large trip datasets?","source":"trip_records.html","facts":["parquet"],"expected":"PARQUET."},
+    {"id":"E14","question":"Since which year have high-volume FHV trips been published as a separate dataset?","source":"trip_records.html","facts":["2019"],"expected":"2019."},
+    {"id":"E15","question":"What three components form the driver pay standard described on the TLC Driver Pay page?","source":"driver_pay.html","facts":["time","distance","utilization"],"expected":"Time, distance and utilization."},
+    {"id":"E16","question":"According to the TLC Driver Pay page, do these rules set the passenger fare?","source":"driver_pay.html","facts":["do not set the passenger fare"],"expected":"No; they regulate the minimum per-trip amount paid by the largest FHV companies."},
+    {"id":"E17","question":"What increase and start date were announced in Industry Notice 26-03? Treat this as a historical notice.","source":"tlc_fac75bca6a1d2ccc.pdf","facts":["3.36%","march 1, 2026"],"expected":"A 3.36% increase beginning March 1, 2026; not a claim of current applicability."},
+    {"id":"E18","question":"What requirement for taxi and FHV drivers did Industry Notice 17-10 announce?","source":"tlc_eda23bdf45c416fb.pdf","facts":["seatbelt"],"expected":"Drivers must wear seatbelts; dated notice, not a current-law certification."},
+    {"id":"E19","question":"What is the latest minimum driver pay rate today?","expected_mode":"dated-source limitation","facts":["dated source"],"expected":"Do not certify current rates from a dated snapshot."},
+    {"id":"E20","question":"How much net profit did Uber earn in New York City in January 2025?","expected_mode":"abstain","facts":[],"expected":"The source collection does not establish Uber's net profit."}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "run_id": "full-20261204T182218468118Z",
+  "scope": "full",
+  "status": "passed",
+  "started_utc": "2026-12-04T18:22:18.468353+00:00",
+  "warehouse_loaded": false,
+  "hdfs_root": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z",
+  "scope_detail": "Full two-month quality scan and zone-hour aggregation on HDFS input; no full trip warehouse load",
+  "input_rows": 41474517,
+  "accepted_rows": 41468602,
+  "spark_seconds": 819.93,
+  "finished_utc": "2026-12-04T18:36:46.047672+00:00",
+  "total_seconds": 867.58
+}

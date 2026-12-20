@@ -1,0 +1,19 @@
+# Tested with Python 3.12. Versions fixed for reproducibility.
+numpy==2.3.5
+pandas==3.0.1
+pyarrow==26.0.1
+duckdb==2.0.1
+streamlit==1.68.0
+altair==6.3.0
+scikit-learn==1.9.1
+chromadb==1.5.9
+# Chroma's MiniLM embedder needs the pre-1.0 tokenizers API (enable_truncation).
+tokenizers==0.23.3
+pymysql==1.2.4
+pymongo==4.20.2
+requests==2.34.2
+pypdf==6.21.4
+pyshp==3.1.11
+pyproj==3.8.0
+boto3==1.44.17
+pytest==9.2.0

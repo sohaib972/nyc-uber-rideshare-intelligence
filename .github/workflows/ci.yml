@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    name: Build warehouse, index and run tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Cache MiniLM embedding model
+        uses: actions/cache@v4
+        with:
+          path: models/onnx
+          key: minilm-onnx-${{ hashFiles('requirements.txt') }}
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt ruff
+      - name: Lint
+        run: ruff check .
+      - name: Build warehouse, analytics, forecast and vector index
+        run: python scripts/bootstrap.py
+      - name: Run tests
+        run: python -m pytest -q
+
+  spark-sample:
+    name: Spark ETL on the 1% sample
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install PySpark
+        run: python -m pip install -r requirements-spark.txt
+      - name: Run the Spark job
+        run: python jobs/spark_etl.py --input data/sample --output build/spark --metrics-json build/spark_validation.json
+      - name: Check row counts
+        run: |
+          python - <<'PY'
+          import json
+          m = json.load(open("build/spark_validation.json"))
+          print(json.dumps(m, indent=2))
+          assert m["input_rows"] == 415152, m["input_rows"]
+          assert m["quality"]["accepted"] == 415080, m["quality"]
+          PY

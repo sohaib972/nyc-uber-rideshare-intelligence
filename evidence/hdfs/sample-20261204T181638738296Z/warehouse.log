@@ -1,0 +1,13 @@
+{
+  "input_rows": 415080,
+  "accepted_rows": 415080,
+  "invalid_wait_rows": 4543,
+  "unknown_zone_rows": 0,
+  "weather_missing_rows": 0,
+  "quality": {
+    "accepted": 415080
+  },
+  "zone_hour_source": "Spark",
+  "sample_only": false,
+  "seconds": 9.34
+}

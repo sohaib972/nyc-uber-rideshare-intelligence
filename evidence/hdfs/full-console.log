@@ -1,0 +1,142 @@
+Running: sudo docker compose -p uber-bigdata -f /home/ec2-user/uber_nyc_project/bigdata/compose.yaml exec -T namenode hdfs dfsadmin -safemode wait
+Safe mode is OFF
+HDFS ready: one live DataNode.
+Running: sudo docker compose -p uber-bigdata -f /home/ec2-user/uber_nyc_project/bigdata/compose.yaml ps -a
+NAME                      IMAGE                 COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+uber-bigdata-datanode-1   apache/hadoop:3.4.2   "/opt/hadoop/bin/hdf…"   datanode   20 minutes ago   Up 20 minutes             
+uber-bigdata-namenode-1   apache/hadoop:3.4.2   "/bin/bash -c 'set -…"   namenode   20 minutes ago   Up 20 minutes (healthy)   127.0.0.1:9870->9870/tcp
+Running: sudo docker compose -p uber-bigdata -f /home/ec2-user/uber_nyc_project/bigdata/compose.yaml exec -T namenode hdfs version
+Hadoop 3.4.2
+Source code repository https://github.com/apache/hadoop.git -r 84e8b89ee2ebe6923691205b9e171badde7a495c
+Compiled by ahmarsu on 2025-08-20T10:30Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.23.4
+From source with checksum fa94c67d4b4be021b9e9515c9b0f7b6
+This command was run using /opt/hadoop/share/hadoop/common/hadoop-common-3.4.2.jar
+Running: sudo docker compose -p uber-bigdata -f /home/ec2-user/uber_nyc_project/bigdata/compose.yaml exec -T namenode hdfs dfsadmin -report
+Configured Capacity: 85819633664 (79.93 GB)
+Present Capacity: 70578331179 (65.73 GB)
+DFS Remaining: 70528962560 (65.69 GB)
+DFS Used: 49368619 (47.08 MB)
+DFS Used%: 0.07%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 172.19.0.3:9866 (uber-bigdata-datanode-1.uber-bigdata_default)
+Hostname: datanode
+Decommission Status : Normal
+Configured Capacity: 85819633664 (79.93 GB)
+DFS Used: 49368619 (47.08 MB)
+Non DFS Used: 15241302485 (14.19 GB)
+DFS Remaining: 70528962560 (65.69 GB)
+DFS Used%: 0.06%
+DFS Remaining%: 82.18%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Dec 04 18:22:28 UTC 2026
+Last Block Report: Fri Dec 04 18:02:10 UTC 2026
+Num of Blocks: 54
+
+
+Running: /usr/bin/python3 /home/ec2-user/uber_nyc_project/scripts/download_data.py --months 2024-12 2025-01
+fhvhv_tripdata_2024-12.parquet ready
+fhvhv_tripdata_2025-01.parquet ready
+Running: sudo docker compose -f /home/ec2-user/uber_nyc_project/compose.yaml exec -T app python -c import json,pyarrow.parquet as pq; paths=['/project/data/raw/fhvhv_tripdata_2024-12.parquet', '/project/data/raw/fhvhv_tripdata_2025-01.parquet']; print(json.dumps({'input_rows':sum(pq.ParquetFile(p).metadata.num_rows for p in paths)}))
+{"input_rows": 41474517}
+Running: sudo docker compose -p uber-bigdata -f /home/ec2-user/uber_nyc_project/bigdata/compose.yaml exec -T namenode hdfs dfs -mkdir -p hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw
+Running: sudo docker compose -p uber-bigdata -f /home/ec2-user/uber_nyc_project/bigdata/compose.yaml exec -T namenode hdfs dfs -put /project/data/raw/fhvhv_tripdata_2024-12.parquet /project/data/raw/fhvhv_tripdata_2025-01.parquet hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw/
+Running: sudo docker compose -p uber-bigdata -f /home/ec2-user/uber_nyc_project/bigdata/compose.yaml exec -T namenode hdfs dfs -ls -h hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw
+Found 2 items
+-rw-r--r--   1 root supergroup    484.0 M 2026-12-04 18:22 hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw/fhvhv_tripdata_2024-12.parquet
+-rw-r--r--   1 root supergroup    468.3 M 2026-12-04 18:22 hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw/fhvhv_tripdata_2025-01.parquet
+Running: sudo docker compose -p uber-bigdata -f /home/ec2-user/uber_nyc_project/bigdata/compose.yaml run --rm --no-deps spark-job --master local[2] --driver-memory 3g --conf spark.sql.files.maxPartitionBytes=67108864 --conf spark.eventLog.enabled=true --conf spark.eventLog.dir=file:///project/evidence/hdfs/full-20261204T182218468118Z/spark-events /project/jobs/spark_etl.py --input hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw --output hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/output --shuffle-partitions 48 --metrics-json /project/evidence/hdfs/full-20261204T182218468118Z/spark_metrics.json --validate-only
+26/12/04 18:23:05 INFO SparkContext: Running Spark version 3.5.3
+26/12/04 18:23:05 INFO SparkContext: OS info Linux, 6.18.62-127.181.amzn2023.x86_64, amd64
+26/12/04 18:23:05 INFO SparkContext: Java version 11.0.24
+26/12/04 18:23:05 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/04 18:23:05 INFO ResourceUtils: ==============================================================
+26/12/04 18:23:05 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/04 18:23:05 INFO ResourceUtils: ==============================================================
+26/12/04 18:23:05 INFO SparkContext: Submitted application: UberNYC-ETL
+26/12/04 18:23:05 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/04 18:23:05 INFO ResourceProfile: Limiting resource is cpu
+26/12/04 18:23:05 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/04 18:23:05 INFO SecurityManager: Changing view acls to: root
+26/12/04 18:23:05 INFO SecurityManager: Changing modify acls to: root
+26/12/04 18:23:05 INFO SecurityManager: Changing view acls groups to: 
+26/12/04 18:23:05 INFO SecurityManager: Changing modify acls groups to: 
+26/12/04 18:23:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/04 18:23:06 INFO Utils: Successfully started service 'sparkDriver' on port 41071.
+26/12/04 18:23:06 INFO SparkEnv: Registering MapOutputTracker
+26/12/04 18:23:06 INFO SparkEnv: Registering BlockManagerMaster
+26/12/04 18:23:06 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/04 18:23:06 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/04 18:23:06 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/04 18:23:06 INFO DiskBlockManager: Created local directory at /project/build/bigdata/spark-tmp/blockmgr-2e0b3a03-f9b5-456a-bbb6-08a036acab89
+26/12/04 18:23:06 INFO MemoryStore: MemoryStore started with capacity 1663.2 MiB
+26/12/04 18:23:06 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/04 18:23:06 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/04 18:23:06 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/04 18:23:07 INFO Executor: Starting executor ID driver on host 1997d8a5856d
+26/12/04 18:23:07 INFO Executor: OS info Linux, 6.18.62-127.181.amzn2023.x86_64, amd64
+26/12/04 18:23:07 INFO Executor: Java version 11.0.24
+26/12/04 18:23:07 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/04 18:23:07 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@379beaa2 for default.
+26/12/04 18:23:07 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35525.
+26/12/04 18:23:07 INFO NettyBlockTransferService: Server created on 1997d8a5856d:35525
+26/12/04 18:23:07 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/04 18:23:07 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 1997d8a5856d, 35525, None)
+26/12/04 18:23:07 INFO BlockManagerMasterEndpoint: Registering block manager 1997d8a5856d:35525 with 1663.2 MiB RAM, BlockManagerId(driver, 1997d8a5856d, 35525, None)
+26/12/04 18:23:07 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 1997d8a5856d, 35525, None)
+26/12/04 18:23:07 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 1997d8a5856d, 35525, None)
+26/12/04 18:23:07 INFO SingleEventLogFileWriter: Logging events to file:/project/evidence/hdfs/full-20261204T182218468118Z/spark-events/local-1796408587112.inprogress
+{
+  "input": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/raw",
+  "output": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z/output",
+  "input_rows": 41474517,
+  "engine": "3.5.3",
+  "quality": {
+    "accepted": 41468602,
+    "invalid_distance": 141,
+    "invalid_money": 5720,
+    "invalid_duration": 54
+  },
+  "aggregate_trips": 41468602,
+  "driver_pay_sum": 834138603.9900007,
+  "valid_wait_rows": 41017574,
+  "seconds": 819.93,
+  "written": false
+}
+Evidence: /home/ec2-user/uber_nyc_project/evidence/hdfs/full-20261204T182218468118Z
+{
+  "run_id": "full-20261204T182218468118Z",
+  "scope": "full",
+  "status": "passed",
+  "started_utc": "2026-12-04T18:22:18.468353+00:00",
+  "warehouse_loaded": false,
+  "hdfs_root": "hdfs://namenode:8020/uber-nyc/full-20261204T182218468118Z",
+  "scope_detail": "Full two-month quality scan and zone-hour aggregation on HDFS input; no full trip warehouse load",
+  "input_rows": 41474517,
+  "accepted_rows": 41468602,
+  "spark_seconds": 819.93,
+  "finished_utc": "2026-12-04T18:36:46.047672+00:00",
+  "total_seconds": 867.58
+}

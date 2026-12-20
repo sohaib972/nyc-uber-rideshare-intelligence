@@ -1,0 +1,2 @@
+dcf0885722bc76ab7b5f22a23b784513caf7e7c2b23381ed854610c436c48887  fhvhv_tripdata_2024-12.parquet
+fcdef276f4e9887f2beab30590165cdea74caef50a1313d71fa01ff6afacca3a  fhvhv_tripdata_2025-01.parquet

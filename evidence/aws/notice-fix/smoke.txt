@@ -1,0 +1,4 @@
+{"question": "What does Industry Notice 20-01 say?", "passed": true, "mode": "abstain", "source_titles": []}
+{"question": "What does Notice 99-99 say?", "passed": true, "mode": "abstain", "source_titles": []}
+{"question": "What does Industry Notice 20-04 say?", "passed": true, "mode": "extractive", "source_titles": ["20 \u2013 04 Curfew Update \u2013 June 3-8, 2020 June 3 \u2013 Consistent with the Mayor\u2019s Emergency Executive Order No. 119, all For Hire Vehicle services are suspended from 8 PM to 12:30 AM daily between June 3 and June 8. Read Industry Notice 20-04"]}
+{"question": "What does Industry Notice 20-04 say?", "passed": true, "mode": "extractive fallback", "source_titles": ["20 \u2013 04 Curfew Update \u2013 June 3-8, 2020 June 3 \u2013 Consistent with the Mayor\u2019s Emergency Executive Order No. 119, all For Hire Vehicle services are suspended from 8 PM to 12:30 AM daily between June 3 and June 8. Read Industry Notice 20-04"]}

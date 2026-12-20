@@ -1,0 +1,10 @@
+[
+  {
+    "Name": "TLC Spark ETL",
+    "ActionOnFailure": "CANCEL_AND_WAIT",
+    "HadoopJarStep": {
+      "Jar": "command-runner.jar",
+      "Args": ["spark-submit", "--deploy-mode", "cluster", "s3://YOUR-BUCKET/code/spark_etl.py", "--input", "s3://YOUR-BUCKET/raw/", "--output", "s3://YOUR-BUCKET/curated/run-YYYYMMDD/"]
+    }
+  }
+]

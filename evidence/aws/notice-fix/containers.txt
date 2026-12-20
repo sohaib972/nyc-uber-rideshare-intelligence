@@ -1,0 +1,6 @@
+NAME                        IMAGE                                                                     COMMAND                  SERVICE   CREATED              STATUS                    PORTS
+uber_nyc_project-app-1      uber_nyc_project-app                                                      "python -m streamlit…"   app       About a minute ago   Up About a minute         127.0.0.1:8501->8501/tcp
+uber_nyc_project-etl-1      sha256:ab3bfbd3f6eb964311284efd56113d8a710582b2f54458cea2a7812a221ec3be   "python scripts/boot…"   etl       4 hours ago          Exited (0) 4 hours ago    
+uber_nyc_project-mongo-1    mongo:8.0                                                                 "docker-entrypoint.s…"   mongo     4 hours ago          Up 14 minutes (healthy)   127.0.0.1:27017->27017/tcp
+uber_nyc_project-mysql-1    mysql:8.0                                                                 "docker-entrypoint.s…"   mysql     4 hours ago          Up 14 minutes (healthy)   127.0.0.1:3306->3306/tcp, 33060/tcp
+uber_nyc_project-ollama-1   ollama/ollama:0.5.7                                                       "/bin/ollama serve"      ollama    3 hours ago          Up 14 minutes             127.0.0.1:11434->11434/tcp

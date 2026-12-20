@@ -1,0 +1,70 @@
+[
+  {
+    "path": "data/raw/fhvhv_tripdata_2024-12.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2024-12.parquet",
+    "bytes": 507534115,
+    "sha256": "dcf0885722bc76ab7b5f22a23b784513caf7e7c2b23381ed854610c436c48887",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "path": "data/raw/fhvhv_tripdata_2025-01.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_2025-01.parquet",
+    "bytes": 491076642,
+    "sha256": "fcdef276f4e9887f2beab30590165cdea74caef50a1313d71fa01ff6afacca3a",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "path": "data/reference/taxi_zone_lookup.csv",
+    "url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv",
+    "bytes": 12331,
+    "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "path": "data/documents/hvfhs_dictionary.pdf",
+    "url": "https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_hvfhs.pdf",
+    "bytes": 117347,
+    "sha256": "5458c35b4cb989c69f1211fa9bfe7462d6ba157569de4aa0480e764b2037c41a",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "path": "data/documents/trip_records.html",
+    "url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+    "bytes": 145395,
+    "sha256": "f162e45873ee714d88d8fa896045f781b576ea2ee2f3c8afeba01eebcc2ada98",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "path": "data/documents/driver_pay.html",
+    "url": "https://www.nyc.gov/site/tlc/about/driver-pay.page",
+    "bytes": 24033,
+    "sha256": "de73a4081b68425a2c349ea94b60d212853717314f522a9f1869f777e36e570a",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "path": "data/documents/congestion.html",
+    "url": "https://www.mta.info/tolls/congestion-relief-zone/taxi-for-hire-vehicle-tolls",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "data/reference/weather_2024.csv",
+    "url": "https://www.ncei.noaa.gov/oa/local-climatological-data/v2/access/2024/LCD_USW00094728_2024.csv",
+    "bytes": 8410492,
+    "sha256": "54e2f2c317609568b221b5b3f9b0092f3552ec1b973d441aaca6045be0bb8fb0",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "path": "data/reference/weather_2025.csv",
+    "url": "https://www.ncei.noaa.gov/oa/local-climatological-data/v2/access/2025/LCD_USW00094728_2025.csv",
+    "bytes": 8135627,
+    "sha256": "955a50175f8b323fbb4228dd66ef542f3e06523455722f541700b3db5502746e",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "path": "data/reference/taxi_zones.zip",
+    "url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zones.zip",
+    "bytes": 1022574,
+    "sha256": "f6d711917bb4340f8f644d5366c51665489eb2d426dd1a4a55677721ae5adf17",
+    "retrieved_on": "2026-12-02"
+  }
+]

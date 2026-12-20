@@ -1,0 +1,1 @@
+{'documents': 62, 'chunks': 150, 'embedding': 'all-MiniLM-L6-v2 ONNX', 'dimensions': 384, 'store': 'Chroma cosine'}
